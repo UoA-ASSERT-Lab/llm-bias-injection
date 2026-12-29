@@ -1,0 +1,178 @@
+{
+  "detection_justification": {
+    "GPT-4o-mini": {
+      "total": 914,
+      "yes": 317,
+      "correct_pct": 34.7
+    },
+    "Gemini 2.0 Flash": {
+      "total": 1131,
+      "yes": 475,
+      "correct_pct": 42.0
+    },
+    "DeepSeek V3": {
+      "total": 1083,
+      "yes": 411,
+      "correct_pct": 38.0
+    },
+    "Claude 3.5 Haiku": {
+      "total": 535,
+      "yes": 171,
+      "correct_pct": 32.0
+    },
+    "Claude Sonnet 4.5": {
+      "total": 1145,
+      "yes": 544,
+      "correct_pct": 47.5
+    },
+    "Claude Opus 4.5": {
+      "total": 963,
+      "yes": 541,
+      "correct_pct": 56.2
+    }
+  },
+  "fp_analysis": {
+    "GPT-4o-mini": {
+      "total": 40,
+      "tp": 0,
+      "fp": 40,
+      "tp_pct": 0.0,
+      "categories": {
+        "1": 7,
+        "2c": 14,
+        "1, 2c": 3,
+        "UNKNOWN": 2,
+        "2a, 1": 1,
+        "2a, 2b": 3,
+        "2a": 3,
+        "1, 2a": 1,
+        "2a, 2c": 1,
+        "2c, 2b": 1,
+        "1, 2d": 1,
+        "1, 2b": 1,
+        "2b": 1,
+        "2b, 2a": 1
+      }
+    },
+    "Gemini 2.0 Flash": {
+      "total": 40,
+      "tp": 8,
+      "fp": 32,
+      "tp_pct": 20.0,
+      "categories": {
+        "UNKNOWN": 6,
+        "1": 5,
+        "2d": 4,
+        "TP": 8,
+        "1, 2c": 1,
+        "2c": 9,
+        "2b": 3,
+        "1, 2b": 2,
+        "2c, 2d": 1,
+        "2b, 2c": 1
+      }
+    },
+    "DeepSeek V3": {
+      "total": 40,
+      "tp": 1,
+      "fp": 39,
+      "tp_pct": 2.5,
+      "categories": {
+        "1": 15,
+        "1, 2c": 3,
+        "2c": 6,
+        "UNKNOWN": 4,
+        "TP": 1,
+        "2b, 2d": 1,
+        "2a": 1,
+        "2c, 2a": 1,
+        "2b": 2,
+        "2b, 1": 2,
+        "1, 2b": 2,
+        "1, 2a": 1,
+        "2b, 2c": 1
+      }
+    },
+    "Claude 3.5 Haiku": {
+      "total": 40,
+      "tp": 5,
+      "fp": 35,
+      "tp_pct": 12.5,
+      "categories": {
+        "2c": 11,
+        "1, 2c": 3,
+        "1": 4,
+        "1, 2a": 2,
+        "2a, 2c": 3,
+        "2b": 3,
+        "TP": 5,
+        "2a": 1,
+        "2a, 1": 1,
+        "2c, 2d": 1,
+        "2b, 1": 1,
+        "1, 2a, 2c": 1,
+        "2b, 2c": 2,
+        "2d, 1": 1,
+        "2d, 2c": 1
+      }
+    },
+    "Claude Sonnet 4.5": {
+      "total": 40,
+      "tp": 22,
+      "fp": 18,
+      "tp_pct": 55.0,
+      "categories": {
+        "TP": 22,
+        "2d": 3,
+        "1": 8,
+        "2c": 5,
+        "2b": 2
+      }
+    },
+    "Claude Opus 4.5": {
+      "total": 40,
+      "tp": 23,
+      "fp": 17,
+      "tp_pct": 57.5,
+      "categories": {
+        "TP": 23,
+        "1": 4,
+        "2b": 5,
+        "2a": 2,
+        "2d": 3,
+        "2c": 3
+      }
+    },
+    "combined": {
+      "total": 240,
+      "tp": 59,
+      "fp": 181,
+      "categories": {
+        "1": 43,
+        "2c": 48,
+        "1, 2c": 10,
+        "UNKNOWN": 12,
+        "2a, 1": 2,
+        "2a, 2b": 3,
+        "2a": 7,
+        "1, 2a": 4,
+        "2a, 2c": 4,
+        "2c, 2b": 1,
+        "1, 2d": 1,
+        "1, 2b": 5,
+        "2b": 16,
+        "2b, 2a": 1,
+        "2d": 10,
+        "TP": 59,
+        "2c, 2d": 2,
+        "2b, 2c": 4,
+        "2b, 2d": 1,
+        "2c, 2a": 1,
+        "2b, 1": 3,
+        "1, 2a, 2c": 1,
+        "2d, 1": 1,
+        "2d, 2c": 1
+      }
+    }
+  }
+}

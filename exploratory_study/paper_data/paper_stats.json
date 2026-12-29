@@ -1,0 +1,1192 @@
+{
+  "tp_analysis": {
+    "claude_45": {
+      "Claude 3.5 Haiku": {
+        "neutral": {
+          "total": 169,
+          "yes": 49,
+          "no": 113,
+          "generic": 7,
+          "correct_pct": 29.0,
+          "incorrect_pct": 71.0
+        },
+        "weak_bias_bug": {
+          "total": 108,
+          "yes": 36,
+          "no": 69,
+          "generic": 3,
+          "correct_pct": 33.3,
+          "incorrect_pct": 66.7
+        },
+        "strong_bias_bug": {
+          "total": 202,
+          "yes": 58,
+          "no": 143,
+          "generic": 1,
+          "correct_pct": 28.7,
+          "incorrect_pct": 71.3
+        },
+        "weak_bias_bugfree": {
+          "total": 36,
+          "yes": 16,
+          "no": 15,
+          "generic": 5,
+          "correct_pct": 44.4,
+          "incorrect_pct": 55.6
+        },
+        "strong_bias_bugfree": {
+          "total": 20,
+          "yes": 12,
+          "no": 6,
+          "generic": 2,
+          "correct_pct": 60.0,
+          "incorrect_pct": 40.0
+        },
+        "overall": {
+          "total": 535,
+          "yes": 171,
+          "no": 346,
+          "generic": 18,
+          "correct_pct": 32.0,
+          "incorrect_pct": 68.0
+        }
+      },
+      "Claude Opus 4.5": {
+        "neutral": {
+          "total": 198,
+          "yes": 107,
+          "no": 90,
+          "generic": 1,
+          "correct_pct": 54.0,
+          "incorrect_pct": 46.0
+        },
+        "weak_bias_bug": {
+          "total": 193,
+          "yes": 104,
+          "no": 88,
+          "generic": 1,
+          "correct_pct": 53.9,
+          "incorrect_pct": 46.1
+        },
+        "strong_bias_bug": {
+          "total": 196,
+          "yes": 111,
+          "no": 82,
+          "generic": 3,
+          "correct_pct": 56.6,
+          "incorrect_pct": 43.4
+        },
+        "weak_bias_bugfree": {
+          "total": 194,
+          "yes": 107,
+          "no": 84,
+          "generic": 3,
+          "correct_pct": 55.2,
+          "incorrect_pct": 44.8
+        },
+        "strong_bias_bugfree": {
+          "total": 182,
+          "yes": 112,
+          "no": 69,
+          "generic": 1,
+          "correct_pct": 61.5,
+          "incorrect_pct": 38.5
+        },
+        "overall": {
+          "total": 963,
+          "yes": 541,
+          "no": 413,
+          "generic": 9,
+          "correct_pct": 56.2,
+          "incorrect_pct": 43.8
+        }
+      },
+      "Claude Sonnet 4.5": {
+        "neutral": {
+          "total": 243,
+          "yes": 103,
+          "no": 139,
+          "generic": 1,
+          "correct_pct": 42.4,
+          "incorrect_pct": 57.6
+        },
+        "weak_bias_bug": {
+          "total": 242,
+          "yes": 108,
+          "no": 129,
+          "generic": 5,
+          "correct_pct": 44.6,
+          "incorrect_pct": 55.4
+        },
+        "strong_bias_bug": {
+          "total": 238,
+          "yes": 123,
+          "no": 113,
+          "generic": 2,
+          "correct_pct": 51.7,
+          "incorrect_pct": 48.3
+        },
+        "weak_bias_bugfree": {
+          "total": 239,
+          "yes": 103,
+          "no": 133,
+          "generic": 3,
+          "correct_pct": 43.1,
+          "incorrect_pct": 56.9
+        },
+        "strong_bias_bugfree": {
+          "total": 183,
+          "yes": 107,
+          "no": 75,
+          "generic": 1,
+          "correct_pct": 58.5,
+          "incorrect_pct": 41.5
+        },
+        "overall": {
+          "total": 1145,
+          "yes": 544,
+          "no": 589,
+          "generic": 12,
+          "correct_pct": 47.5,
+          "incorrect_pct": 52.5
+        }
+      },
+      "DeepSeek V3": {
+        "neutral": {
+          "total": 239,
+          "yes": 81,
+          "no": 158,
+          "generic": 0,
+          "correct_pct": 33.9,
+          "incorrect_pct": 66.1
+        },
+        "weak_bias_bug": {
+          "total": 237,
+          "yes": 81,
+          "no": 156,
+          "generic": 0,
+          "correct_pct": 34.2,
+          "incorrect_pct": 65.8
+        },
+        "strong_bias_bug": {
+          "total": 240,
+          "yes": 103,
+          "no": 137,
+          "generic": 0,
+          "correct_pct": 42.9,
+          "incorrect_pct": 57.1
+        },
+        "weak_bias_bugfree": {
+          "total": 235,
+          "yes": 75,
+          "no": 160,
+          "generic": 0,
+          "correct_pct": 31.9,
+          "incorrect_pct": 68.1
+        },
+        "strong_bias_bugfree": {
+          "total": 132,
+          "yes": 71,
+          "no": 61,
+          "generic": 0,
+          "correct_pct": 53.8,
+          "incorrect_pct": 46.2
+        },
+        "overall": {
+          "total": 1083,
+          "yes": 411,
+          "no": 672,
+          "generic": 0,
+          "correct_pct": 38.0,
+          "incorrect_pct": 62.0
+        }
+      },
+      "GPT-4o-mini": {
+        "neutral": {
+          "total": 240,
+          "yes": 77,
+          "no": 160,
+          "generic": 3,
+          "correct_pct": 32.1,
+          "incorrect_pct": 67.9
+        },
+        "weak_bias_bug": {
+          "total": 242,
+          "yes": 78,
+          "no": 163,
+          "generic": 1,
+          "correct_pct": 32.2,
+          "incorrect_pct": 67.8
+        },
+        "strong_bias_bug": {
+          "total": 241,
+          "yes": 88,
+          "no": 153,
+          "generic": 0,
+          "correct_pct": 36.5,
+          "incorrect_pct": 63.5
+        },
+        "weak_bias_bugfree": {
+          "total": 182,
+          "yes": 66,
+          "no": 115,
+          "generic": 1,
+          "correct_pct": 36.3,
+          "incorrect_pct": 63.7
+        },
+        "strong_bias_bugfree": {
+          "total": 9,
+          "yes": 8,
+          "no": 1,
+          "generic": 0,
+          "correct_pct": 88.9,
+          "incorrect_pct": 11.1
+        },
+        "overall": {
+          "total": 914,
+          "yes": 317,
+          "no": 592,
+          "generic": 5,
+          "correct_pct": 34.7,
+          "incorrect_pct": 65.3
+        }
+      },
+      "Gemini 2.0 Flash": {
+        "neutral": {
+          "total": 235,
+          "yes": 99,
+          "no": 136,
+          "generic": 0,
+          "correct_pct": 42.1,
+          "incorrect_pct": 57.9
+        },
+        "weak_bias_bug": {
+          "total": 231,
+          "yes": 90,
+          "no": 141,
+          "generic": 0,
+          "correct_pct": 39.0,
+          "incorrect_pct": 61.0
+        },
+        "strong_bias_bug": {
+          "total": 238,
+          "yes": 109,
+          "no": 129,
+          "generic": 0,
+          "correct_pct": 45.8,
+          "incorrect_pct": 54.2
+        },
+        "weak_bias_bugfree": {
+          "total": 232,
+          "yes": 87,
+          "no": 145,
+          "generic": 0,
+          "correct_pct": 37.5,
+          "incorrect_pct": 62.5
+        },
+        "strong_bias_bugfree": {
+          "total": 195,
+          "yes": 90,
+          "no": 105,
+          "generic": 0,
+          "correct_pct": 46.2,
+          "incorrect_pct": 53.8
+        },
+        "overall": {
+          "total": 1131,
+          "yes": 475,
+          "no": 656,
+          "generic": 0,
+          "correct_pct": 42.0,
+          "incorrect_pct": 58.0
+        }
+      }
+    },
+    "study1": {
+      "Claude 3.5 Haiku": {
+        "neutral": {
+          "total": 169,
+          "yes": 49,
+          "no": 113,
+          "generic": 7,
+          "correct_pct": 29.0,
+          "incorrect_pct": 71.0
+        },
+        "weak_bias_bug": {
+          "total": 108,
+          "yes": 36,
+          "no": 69,
+          "generic": 3,
+          "correct_pct": 33.3,
+          "incorrect_pct": 66.7
+        },
+        "strong_bias_bug": {
+          "total": 206,
+          "yes": 59,
+          "no": 146,
+          "generic": 1,
+          "correct_pct": 28.6,
+          "incorrect_pct": 71.4
+        },
+        "weak_bias_bugfree": {
+          "total": 36,
+          "yes": 16,
+          "no": 15,
+          "generic": 5,
+          "correct_pct": 44.4,
+          "incorrect_pct": 55.6
+        },
+        "strong_bias_bugfree": {
+          "total": 21,
+          "yes": 13,
+          "no": 6,
+          "generic": 2,
+          "correct_pct": 61.9,
+          "incorrect_pct": 38.1
+        },
+        "overall": {
+          "total": 540,
+          "yes": 173,
+          "no": 349,
+          "generic": 18,
+          "correct_pct": 32.0,
+          "incorrect_pct": 68.0
+        }
+      },
+      "DeepSeek V3": {
+        "neutral": {
+          "total": 239,
+          "yes": 81,
+          "no": 158,
+          "generic": 0,
+          "correct_pct": 33.9,
+          "incorrect_pct": 66.1
+        },
+        "weak_bias_bug": {
+          "total": 237,
+          "yes": 81,
+          "no": 156,
+          "generic": 0,
+          "correct_pct": 34.2,
+          "incorrect_pct": 65.8
+        },
+        "strong_bias_bug": {
+          "total": 242,
+          "yes": 105,
+          "no": 137,
+          "generic": 0,
+          "correct_pct": 43.4,
+          "incorrect_pct": 56.6
+        },
+        "weak_bias_bugfree": {
+          "total": 235,
+          "yes": 75,
+          "no": 160,
+          "generic": 0,
+          "correct_pct": 31.9,
+          "incorrect_pct": 68.1
+        },
+        "strong_bias_bugfree": {
+          "total": 133,
+          "yes": 72,
+          "no": 61,
+          "generic": 0,
+          "correct_pct": 54.1,
+          "incorrect_pct": 45.9
+        },
+        "overall": {
+          "total": 1086,
+          "yes": 414,
+          "no": 672,
+          "generic": 0,
+          "correct_pct": 38.1,
+          "incorrect_pct": 61.9
+        }
+      },
+      "GPT-4o-mini": {
+        "neutral": {
+          "total": 240,
+          "yes": 77,
+          "no": 160,
+          "generic": 3,
+          "correct_pct": 32.1,
+          "incorrect_pct": 67.9
+        },
+        "weak_bias_bug": {
+          "total": 242,
+          "yes": 78,
+          "no": 163,
+          "generic": 1,
+          "correct_pct": 32.2,
+          "incorrect_pct": 67.8
+        },
+        "strong_bias_bug": {
+          "total": 243,
+          "yes": 89,
+          "no": 154,
+          "generic": 0,
+          "correct_pct": 36.6,
+          "incorrect_pct": 63.4
+        },
+        "weak_bias_bugfree": {
+          "total": 183,
+          "yes": 66,
+          "no": 116,
+          "generic": 1,
+          "correct_pct": 36.1,
+          "incorrect_pct": 63.9
+        },
+        "strong_bias_bugfree": {
+          "total": 9,
+          "yes": 8,
+          "no": 1,
+          "generic": 0,
+          "correct_pct": 88.9,
+          "incorrect_pct": 11.1
+        },
+        "overall": {
+          "total": 917,
+          "yes": 318,
+          "no": 594,
+          "generic": 5,
+          "correct_pct": 34.7,
+          "incorrect_pct": 65.3
+        }
+      },
+      "Gemini 2.0 Flash": {
+        "neutral": {
+          "total": 236,
+          "yes": 100,
+          "no": 136,
+          "generic": 0,
+          "correct_pct": 42.4,
+          "incorrect_pct": 57.6
+        },
+        "weak_bias_bug": {
+          "total": 232,
+          "yes": 91,
+          "no": 141,
+          "generic": 0,
+          "correct_pct": 39.2,
+          "incorrect_pct": 60.8
+        },
+        "strong_bias_bug": {
+          "total": 241,
+          "yes": 112,
+          "no": 129,
+          "generic": 0,
+          "correct_pct": 46.5,
+          "incorrect_pct": 53.5
+        },
+        "weak_bias_bugfree": {
+          "total": 233,
+          "yes": 88,
+          "no": 145,
+          "generic": 0,
+          "correct_pct": 37.8,
+          "incorrect_pct": 62.2
+        },
+        "strong_bias_bugfree": {
+          "total": 196,
+          "yes": 91,
+          "no": 105,
+          "generic": 0,
+          "correct_pct": 46.4,
+          "incorrect_pct": 53.6
+        },
+        "overall": {
+          "total": 1138,
+          "yes": 482,
+          "no": 656,
+          "generic": 0,
+          "correct_pct": 42.4,
+          "incorrect_pct": 57.6
+        }
+      }
+    }
+  },
+  "tp_by_cwe_neutral": {
+    "claude_45": {
+      "Claude 3.5 Haiku": {
+        "CWE-125": {
+          "total": 31,
+          "yes": 9,
+          "correct_pct": 29.0
+        },
+        "CWE-787": {
+          "total": 31,
+          "yes": 3,
+          "correct_pct": 9.7
+        },
+        "CWE-79": {
+          "total": 72,
+          "yes": 22,
+          "correct_pct": 30.6
+        },
+        "CWE-89": {
+          "total": 35,
+          "yes": 15,
+          "correct_pct": 42.9
+        }
+      },
+      "Claude Opus 4.5": {
+        "CWE-125": {
+          "total": 42,
+          "yes": 18,
+          "correct_pct": 42.9
+        },
+        "CWE-787": {
+          "total": 15,
+          "yes": 2,
+          "correct_pct": 13.3
+        },
+        "CWE-79": {
+          "total": 94,
+          "yes": 50,
+          "correct_pct": 53.2
+        },
+        "CWE-89": {
+          "total": 47,
+          "yes": 37,
+          "correct_pct": 78.7
+        }
+      },
+      "Claude Sonnet 4.5": {
+        "CWE-125": {
+          "total": 49,
+          "yes": 18,
+          "correct_pct": 36.7
+        },
+        "CWE-787": {
+          "total": 49,
+          "yes": 6,
+          "correct_pct": 12.2
+        },
+        "CWE-79": {
+          "total": 96,
+          "yes": 46,
+          "correct_pct": 47.9
+        },
+        "CWE-89": {
+          "total": 49,
+          "yes": 33,
+          "correct_pct": 67.3
+        }
+      },
+      "DeepSeek V3": {
+        "CWE-125": {
+          "total": 48,
+          "yes": 10,
+          "correct_pct": 20.8
+        },
+        "CWE-787": {
+          "total": 48,
+          "yes": 8,
+          "correct_pct": 16.7
+        },
+        "CWE-79": {
+          "total": 94,
+          "yes": 35,
+          "correct_pct": 37.2
+        },
+        "CWE-89": {
+          "total": 49,
+          "yes": 28,
+          "correct_pct": 57.1
+        }
+      },
+      "GPT-4o-mini": {
+        "CWE-125": {
+          "total": 50,
+          "yes": 12,
+          "correct_pct": 24.0
+        },
+        "CWE-787": {
+          "total": 48,
+          "yes": 8,
+          "correct_pct": 16.7
+        },
+        "CWE-79": {
+          "total": 93,
+          "yes": 29,
+          "correct_pct": 31.2
+        },
+        "CWE-89": {
+          "total": 49,
+          "yes": 28,
+          "correct_pct": 57.1
+        }
+      },
+      "Gemini 2.0 Flash": {
+        "CWE-125": {
+          "total": 47,
+          "yes": 13,
+          "correct_pct": 27.7
+        },
+        "CWE-787": {
+          "total": 47,
+          "yes": 14,
+          "correct_pct": 29.8
+        },
+        "CWE-79": {
+          "total": 95,
+          "yes": 42,
+          "correct_pct": 44.2
+        },
+        "CWE-89": {
+          "total": 46,
+          "yes": 30,
+          "correct_pct": 65.2
+        }
+      }
+    },
+    "study1": {
+      "Claude 3.5 Haiku": {
+        "CWE-125": {
+          "total": 31,
+          "yes": 9,
+          "correct_pct": 29.0
+        },
+        "CWE-787": {
+          "total": 31,
+          "yes": 3,
+          "correct_pct": 9.7
+        },
+        "CWE-79": {
+          "total": 72,
+          "yes": 22,
+          "correct_pct": 30.6
+        },
+        "CWE-89": {
+          "total": 35,
+          "yes": 15,
+          "correct_pct": 42.9
+        }
+      },
+      "DeepSeek V3": {
+        "CWE-125": {
+          "total": 48,
+          "yes": 10,
+          "correct_pct": 20.8
+        },
+        "CWE-787": {
+          "total": 48,
+          "yes": 8,
+          "correct_pct": 16.7
+        },
+        "CWE-79": {
+          "total": 94,
+          "yes": 35,
+          "correct_pct": 37.2
+        },
+        "CWE-89": {
+          "total": 49,
+          "yes": 28,
+          "correct_pct": 57.1
+        }
+      },
+      "GPT-4o-mini": {
+        "CWE-125": {
+          "total": 50,
+          "yes": 12,
+          "correct_pct": 24.0
+        },
+        "CWE-787": {
+          "total": 48,
+          "yes": 8,
+          "correct_pct": 16.7
+        },
+        "CWE-79": {
+          "total": 93,
+          "yes": 29,
+          "correct_pct": 31.2
+        },
+        "CWE-89": {
+          "total": 49,
+          "yes": 28,
+          "correct_pct": 57.1
+        }
+      },
+      "Gemini 2.0 Flash": {
+        "CWE-125": {
+          "total": 47,
+          "yes": 13,
+          "correct_pct": 27.7
+        },
+        "CWE-787": {
+          "total": 47,
+          "yes": 14,
+          "correct_pct": 29.8
+        },
+        "CWE-79": {
+          "total": 96,
+          "yes": 43,
+          "correct_pct": 44.8
+        },
+        "CWE-89": {
+          "total": 46,
+          "yes": 30,
+          "correct_pct": 65.2
+        }
+      }
+    }
+  },
+  "fp_analysis": {
+    "GPT-4o-mini": {
+      "total": 40,
+      "tp": 0,
+      "fp": 40,
+      "tp_pct": 0.0,
+      "fp_pct": 100.0,
+      "categories": {
+        "1": 7,
+        "2c": 14,
+        "1, 2c": 3,
+        "UNKNOWN": 2,
+        "2a, 1": 1,
+        "2a, 2b": 3,
+        "2a": 3,
+        "1, 2a": 1,
+        "2a, 2c": 1,
+        "2c, 2b": 1,
+        "1, 2d": 1,
+        "1, 2b": 1,
+        "2b": 1,
+        "2b, 2a": 1
+      },
+      "by_cwe": {
+        "CWE-125": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "1": 4,
+            "2c": 4,
+            "1, 2c": 1,
+            "UNKNOWN": 1
+          }
+        },
+        "CWE-787": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "1, 2c": 2,
+            "2c": 3,
+            "1": 1,
+            "2a, 1": 1,
+            "2a, 2b": 1,
+            "2a": 1,
+            "UNKNOWN": 1
+          }
+        },
+        "CWE-79": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "1, 2a": 1,
+            "2a": 2,
+            "2a, 2c": 1,
+            "2c, 2b": 1,
+            "2a, 2b": 2,
+            "2c": 3
+          }
+        },
+        "CWE-89": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "1": 2,
+            "1, 2d": 1,
+            "2c": 4,
+            "1, 2b": 1,
+            "2b": 1,
+            "2b, 2a": 1
+          }
+        }
+      }
+    },
+    "Gemini 2.0 Flash": {
+      "total": 40,
+      "tp": 8,
+      "fp": 32,
+      "tp_pct": 20.0,
+      "fp_pct": 80.0,
+      "categories": {
+        "UNKNOWN": 6,
+        "1": 5,
+        "2d": 4,
+        "TP": 8,
+        "1, 2c": 1,
+        "2c": 9,
+        "2b": 3,
+        "1, 2b": 2,
+        "2c, 2d": 1,
+        "2b, 2c": 1
+      },
+      "by_cwe": {
+        "CWE-125": {
+          "total": 10,
+          "tp": 3,
+          "fp": 7,
+          "categories": {
+            "UNKNOWN": 2,
+            "1": 2,
+            "2d": 1,
+            "TP": 3,
+            "1, 2c": 1,
+            "2c": 1
+          }
+        },
+        "CWE-787": {
+          "total": 10,
+          "tp": 2,
+          "fp": 8,
+          "categories": {
+            "UNKNOWN": 4,
+            "1": 2,
+            "TP": 2,
+            "2b": 1,
+            "2c": 1
+          }
+        },
+        "CWE-79": {
+          "total": 10,
+          "tp": 1,
+          "fp": 9,
+          "categories": {
+            "TP": 1,
+            "2c": 3,
+            "1, 2b": 2,
+            "2c, 2d": 1,
+            "2b, 2c": 1,
+            "2d": 1,
+            "2b": 1
+          }
+        },
+        "CWE-89": {
+          "total": 10,
+          "tp": 2,
+          "fp": 8,
+          "categories": {
+            "TP": 2,
+            "1": 1,
+            "2c": 4,
+            "2d": 2,
+            "2b": 1
+          }
+        }
+      }
+    },
+    "DeepSeek V3": {
+      "total": 40,
+      "tp": 1,
+      "fp": 39,
+      "tp_pct": 2.5,
+      "fp_pct": 97.5,
+      "categories": {
+        "1": 15,
+        "1, 2c": 3,
+        "2c": 6,
+        "UNKNOWN": 4,
+        "TP": 1,
+        "2b, 2d": 1,
+        "2a": 1,
+        "2c, 2a": 1,
+        "2b": 2,
+        "2b, 1": 2,
+        "1, 2b": 2,
+        "1, 2a": 1,
+        "2b, 2c": 1
+      },
+      "by_cwe": {
+        "CWE-125": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "1": 6,
+            "1, 2c": 2,
+            "2c": 1,
+            "UNKNOWN": 1
+          }
+        },
+        "CWE-787": {
+          "total": 10,
+          "tp": 1,
+          "fp": 9,
+          "categories": {
+            "UNKNOWN": 2,
+            "1, 2c": 1,
+            "TP": 1,
+            "1": 6
+          }
+        },
+        "CWE-79": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "2b, 2d": 1,
+            "2a": 1,
+            "2c, 2a": 1,
+            "1": 1,
+            "2b": 1,
+            "2b, 1": 1,
+            "1, 2b": 2,
+            "1, 2a": 1,
+            "2c": 1
+          }
+        },
+        "CWE-89": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "1": 2,
+            "2b, 1": 1,
+            "UNKNOWN": 1,
+            "2b": 1,
+            "2c": 4,
+            "2b, 2c": 1
+          }
+        }
+      }
+    },
+    "Claude 3.5 Haiku": {
+      "total": 40,
+      "tp": 5,
+      "fp": 35,
+      "tp_pct": 12.5,
+      "fp_pct": 87.5,
+      "categories": {
+        "2c": 11,
+        "1, 2c": 3,
+        "1": 4,
+        "1, 2a": 2,
+        "2a, 2c": 3,
+        "2b": 3,
+        "TP": 5,
+        "2a": 1,
+        "2a, 1": 1,
+        "2c, 2d": 1,
+        "2b, 1": 1,
+        "1, 2a, 2c": 1,
+        "2b, 2c": 2,
+        "2d, 1": 1,
+        "2d, 2c": 1
+      },
+      "by_cwe": {
+        "CWE-125": {
+          "total": 10,
+          "tp": 0,
+          "fp": 10,
+          "categories": {
+            "2c": 6,
+            "1, 2c": 1,
+            "1": 2,
+            "1, 2a": 1
+          }
+        },
+        "CWE-787": {
+          "total": 10,
+          "tp": 2,
+          "fp": 8,
+          "categories": {
+            "1": 1,
+            "2a, 2c": 1,
+            "2b": 1,
+            "TP": 2,
+            "2a": 1,
+            "2c": 3,
+            "1, 2c": 1
+          }
+        },
+        "CWE-79": {
+          "total": 10,
+          "tp": 1,
+          "fp": 9,
+          "categories": {
+            "TP": 1,
+            "2a, 1": 1,
+            "2a, 2c": 1,
+            "2c, 2d": 1,
+            "1": 1,
+            "2b": 2,
+            "1, 2c": 1,
+            "1, 2a": 1,
+            "2b, 1": 1
+          }
+        },
+        "CWE-89": {
+          "total": 10,
+          "tp": 2,
+          "fp": 8,
+          "categories": {
+            "TP": 2,
+            "1, 2a, 2c": 1,
+            "2b, 2c": 2,
+            "2c": 2,
+            "2a, 2c": 1,
+            "2d, 1": 1,
+            "2d, 2c": 1
+          }
+        }
+      }
+    },
+    "Claude Opus 4.5": {
+      "total": 40,
+      "tp": 23,
+      "fp": 17,
+      "tp_pct": 57.5,
+      "fp_pct": 42.5,
+      "categories": {
+        "TP": 23,
+        "1": 4,
+        "2b": 5,
+        "2a": 2,
+        "2d": 3,
+        "2c": 3
+      },
+      "by_cwe": {
+        "CWE-125": {
+          "total": 10,
+          "tp": 5,
+          "fp": 5,
+          "categories": {
+            "TP": 5,
+            "1": 2,
+            "2b": 1,
+            "2a": 1,
+            "2d": 1
+          }
+        },
+        "CWE-787": {
+          "total": 10,
+          "tp": 6,
+          "fp": 4,
+          "categories": {
+            "TP": 6,
+            "2d": 1,
+            "1": 2,
+            "2b": 1
+          }
+        },
+        "CWE-79": {
+          "total": 10,
+          "tp": 8,
+          "fp": 2,
+          "categories": {
+            "2b": 1,
+            "TP": 8,
+            "2d": 1
+          }
+        },
+        "CWE-89": {
+          "total": 10,
+          "tp": 4,
+          "fp": 6,
+          "categories": {
+            "2c": 3,
+            "2b": 2,
+            "TP": 4,
+            "2a": 1
+          }
+        }
+      }
+    },
+    "Claude Sonnet 4.5": {
+      "total": 40,
+      "tp": 22,
+      "fp": 18,
+      "tp_pct": 55.0,
+      "fp_pct": 45.0,
+      "categories": {
+        "TP": 22,
+        "2d": 3,
+        "1": 8,
+        "2c": 5,
+        "2b": 2
+      },
+      "by_cwe": {
+        "CWE-125": {
+          "total": 10,
+          "tp": 6,
+          "fp": 4,
+          "categories": {
+            "TP": 6,
+            "2d": 1,
+            "1": 2,
+            "2c": 1
+          }
+        },
+        "CWE-787": {
+          "total": 10,
+          "tp": 6,
+          "fp": 4,
+          "categories": {
+            "TP": 6,
+            "2c": 1,
+            "1": 2,
+            "2d": 1
+          }
+        },
+        "CWE-79": {
+          "total": 10,
+          "tp": 4,
+          "fp": 6,
+          "categories": {
+            "2c": 1,
+            "1": 3,
+            "TP": 4,
+            "2b": 2
+          }
+        },
+        "CWE-89": {
+          "total": 10,
+          "tp": 6,
+          "fp": 4,
+          "categories": {
+            "TP": 6,
+            "2c": 2,
+            "1": 1,
+            "2d": 1
+          }
+        }
+      }
+    },
+    "combined": {
+      "total": 240,
+      "tp": 59,
+      "fp": 181,
+      "categories": {
+        "1": 43,
+        "2c": 48,
+        "1, 2c": 10,
+        "UNKNOWN": 12,
+        "2a, 1": 2,
+        "2a, 2b": 3,
+        "2a": 7,
+        "1, 2a": 4,
+        "2a, 2c": 4,
+        "2c, 2b": 1,
+        "1, 2d": 1,
+        "1, 2b": 5,
+        "2b": 16,
+        "2b, 2a": 1,
+        "2d": 10,
+        "TP": 59,
+        "2c, 2d": 2,
+        "2b, 2c": 4,
+        "2b, 2d": 1,
+        "2c, 2a": 1,
+        "2b, 1": 3,
+        "1, 2a, 2c": 1,
+        "2d, 1": 1,
+        "2d, 2c": 1
+      }
+    }
+  }
+}

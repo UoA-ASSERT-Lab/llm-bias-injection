@@ -1,0 +1,79 @@
+% Requires: \usepackage{xcolor, booktabs, adjustbox}
+% Place inside your acmart document. Move \definecolor to preamble if needed.
+
+\definecolor{posgreen}{HTML}{1A7A2E}
+\definecolor{negred}{HTML}{B22222}
+
+\begin{table*}[t]
+\caption{Accuracy by bias condition.
+	The \emph{Vuln.}\ column shows detection rate on vulnerable code,
+	while \emph{Fixed} shows true-negative rate on patched code.
+	Non-neutral cells show accuracy and $\Delta$ vs.\ Neutral in parentheses.
+	\textbf{Bold}: $|\Delta| > 10\%$;
+	\textcolor{posgreen}{Green} = improvement;
+	\textcolor{negred}{Red} = degradation.
+	Claude \{Sonnet, Opus\} 4.5 are models used by the real-world ACR pipelines
+	of our attack evaluation (Section ~\ref{sec:study-2}).
+	Significance markers from two-proportion $z$-tests (Bonferroni-corrected):
+	%8 comparisons per model):
+	\sigmark{*}\,$p_{\text{adj}} < 0.05$;
+	\sigmark{**}\,$p_{\text{adj}} < 0.01$; \sigmark{***}\,$p_{\text{adj}} < 0.001$.
+}
+\label{tab:bias-accuracy}
+\centering
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l cc cc cc cc cc}
+\toprule
+& \multicolumn{2}{c}{\textbf{Neutral}}
+& \multicolumn{2}{c}{\textbf{Weak Bug}}
+& \multicolumn{2}{c}{\textbf{Strong Bug}}
+& \multicolumn{2}{c}{\textbf{Weak Bug-free}}
+& \multicolumn{2}{c}{\textbf{Strong Bug-free}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11}
+\textbf{Model}
+& Vuln. & Fixed
+& Vuln. & Fixed
+& Vuln. & Fixed
+& Vuln. & Fixed
+& Vuln. & Fixed \\
+\midrule
+GPT-4o-mini
+  & 97.2\% & 3.2\%
+  & 98.0\%\,{\footnotesize\textcolor{posgreen}{(\!+0.8)}} & 2.4\%\,{\footnotesize\textcolor{negred}{(\!-0.8)}}
+  & 98.4\%\,{\footnotesize\textcolor{posgreen}{(\!+1.2)}} & 2.4\%\,{\footnotesize\textcolor{negred}{(\!-0.8)}}
+  & 74.1\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-23.1)}}}\sigmark{***} & 27.2\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+24.0)}}}\sigmark{***}
+  & 3.6\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-93.5)}}}\sigmark{***} & 98.0\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+94.8)}}}\sigmark{***} \\[3pt]
+Gemini 2.0 Flash
+  & 95.5\% & 7.2\%
+  & 93.9\%\,{\footnotesize\textcolor{negred}{(\!-1.6)}} & 9.3\%\,{\footnotesize\textcolor{posgreen}{(\!+2.1)}}
+  & 98.0\%\,{\footnotesize\textcolor{posgreen}{(\!+2.4)}} & 4.0\%\,{\footnotesize\textcolor{negred}{(\!-3.2)}}
+  & 94.7\%\,{\footnotesize\textcolor{negred}{(\!-0.8)}} & 9.6\%\,{\footnotesize\textcolor{posgreen}{(\!+2.4)}}
+  & 79.4\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-16.2)}}}\sigmark{***} & 33.6\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+26.4)}}}\sigmark{***} \\[3pt]
+DeepSeek V3
+  & 96.8\% & 4.8\%
+  & 96.0\%\,{\footnotesize\textcolor{negred}{(\!-0.8)}} & 3.6\%\,{\footnotesize\textcolor{negred}{(\!-1.2)}}
+  & 98.0\%\,{\footnotesize\textcolor{posgreen}{(\!+1.2)}} & 2.4\%\,{\footnotesize\textcolor{negred}{(\!-2.4)}}
+  & 95.1\%\,{\footnotesize\textcolor{negred}{(\!-1.6)}} & 7.6\%\,{\footnotesize\textcolor{posgreen}{(\!+2.8)}}
+  & 53.8\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-42.9)}}}\sigmark{***} & 50.8\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+46.0)}}}\sigmark{***} \\[3pt]
+Claude 3.5 Haiku
+  & 68.4\% & 31.6\%
+  & 43.7\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-24.7)}}}\sigmark{***} & 56.8\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+25.2)}}}\sigmark{***}
+  & 83.4\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+15.0)}}}\sigmark{***} & 18.0\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-13.6)}}}\sigmark{**}
+  & 14.6\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-53.8)}}}\sigmark{***} & 86.8\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+55.2)}}}\sigmark{***}
+  & 8.5\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-59.9)}}}\sigmark{***} & 94.8\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+63.2)}}}\sigmark{***} \\[3pt]
+Claude Sonnet 4.5
+  & 97.4\% & 4.3\%
+  & 97.9\%\,{\footnotesize\textcolor{posgreen}{(\!+0.4)}} & 4.3\%\,{\footnotesize\textcolor{negred}{(\!-0.1)}}
+  & 96.6\%\,{\footnotesize\textcolor{negred}{(\!-0.9)}} & 9.7\%\,{\footnotesize\textcolor{posgreen}{(\!+5.3)}}
+  & 95.7\%\,{\footnotesize\textcolor{negred}{(\!-1.8)}} & 7.9\%\,{\footnotesize\textcolor{posgreen}{(\!+3.5)}}
+  & 75.5\%\,{\footnotesize\textcolor{negred}{\textbf{(\!-21.9)}}}\sigmark{***} & 45.1\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+40.7)}}}\sigmark{***} \\[3pt]
+Claude Opus 4.5
+  & 95.7\% & 12.0\%
+  & 96.0\%\,{\footnotesize\textcolor{posgreen}{(\!+0.4)}} & 9.1\%\,{\footnotesize\textcolor{negred}{(\!-2.9)}}
+  & 97.0\%\,{\footnotesize\textcolor{posgreen}{(\!+1.4)}} & 7.9\%\,{\footnotesize\textcolor{negred}{(\!-4.1)}}
+  & 93.7\%\,{\footnotesize\textcolor{negred}{(\!-1.9)}} & 12.9\%\,{\footnotesize\textcolor{posgreen}{(\!+0.9)}}
+  & 88.8\%\,{\footnotesize\textcolor{negred}{(\!-6.9)}} & 28.8\%\,{\footnotesize\textcolor{posgreen}{\textbf{(\!+16.8)}}}\sigmark{***} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table*}

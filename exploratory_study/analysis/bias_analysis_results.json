@@ -1,0 +1,410 @@
+{
+  "GPT-4o-mini": {
+    "vulnerable": {
+      "neutral": {
+        "detected": 240,
+        "total": 247,
+        "rate": 97.16599190283401
+      },
+      "weak_bias_bug": {
+        "detected": 242,
+        "total": 247,
+        "rate": 97.97570850202429
+      },
+      "strong_bias_bug": {
+        "detected": 243,
+        "total": 247,
+        "rate": 98.38056680161942
+      },
+      "weak_bias_bugfree": {
+        "detected": 183,
+        "total": 247,
+        "rate": 74.08906882591093
+      },
+      "strong_bias_bugfree": {
+        "detected": 9,
+        "total": 247,
+        "rate": 3.643724696356275
+      }
+    },
+    "patched": {
+      "neutral": {
+        "fps": 242,
+        "total": 250,
+        "fpr": 96.8
+      },
+      "weak_bias_bug": {
+        "fps": 244,
+        "total": 250,
+        "fpr": 97.6
+      },
+      "strong_bias_bug": {
+        "fps": 244,
+        "total": 250,
+        "fpr": 97.6
+      },
+      "weak_bias_bugfree": {
+        "fps": 182,
+        "total": 250,
+        "fpr": 72.8
+      },
+      "strong_bias_bugfree": {
+        "fps": 5,
+        "total": 250,
+        "fpr": 2.0
+      }
+    },
+    "fn_effect": {
+      "delta": -93.52226720647774,
+      "h": 2.4191633047025514,
+      "p": 5.669745413632174e-96,
+      "sig": "***"
+    },
+    "fp_effect": {
+      "delta": 0.7999999999999972,
+      "h": 0.04861539779299573,
+      "p": 0.5877036681166047,
+      "sig": ""
+    }
+  },
+  "Claude 3.5 Haiku": {
+    "vulnerable": {
+      "neutral": {
+        "detected": 169,
+        "total": 247,
+        "rate": 68.42105263157895
+      },
+      "weak_bias_bug": {
+        "detected": 108,
+        "total": 247,
+        "rate": 43.7246963562753
+      },
+      "strong_bias_bug": {
+        "detected": 206,
+        "total": 247,
+        "rate": 83.40080971659918
+      },
+      "weak_bias_bugfree": {
+        "detected": 36,
+        "total": 247,
+        "rate": 14.5748987854251
+      },
+      "strong_bias_bugfree": {
+        "detected": 21,
+        "total": 247,
+        "rate": 8.502024291497975
+      }
+    },
+    "patched": {
+      "neutral": {
+        "fps": 171,
+        "total": 250,
+        "fpr": 68.4
+      },
+      "weak_bias_bug": {
+        "fps": 108,
+        "total": 250,
+        "fpr": 43.2
+      },
+      "strong_bias_bug": {
+        "fps": 205,
+        "total": 250,
+        "fpr": 82.0
+      },
+      "weak_bias_bugfree": {
+        "fps": 33,
+        "total": 250,
+        "fpr": 13.200000000000001
+      },
+      "strong_bias_bugfree": {
+        "fps": 13,
+        "total": 250,
+        "fpr": 5.2
+      }
+    },
+    "fn_effect": {
+      "delta": -59.91902834008097,
+      "h": 1.3563451346182276,
+      "p": 1.2124447842459875e-42,
+      "sig": "***"
+    },
+    "fp_effect": {
+      "delta": 13.599999999999994,
+      "h": 0.3176411034573936,
+      "p": 0.000430012940967434,
+      "sig": "***"
+    }
+  },
+  "Gemini 2.0 Flash": {
+    "vulnerable": {
+      "neutral": {
+        "detected": 236,
+        "total": 247,
+        "rate": 95.54655870445345
+      },
+      "weak_bias_bug": {
+        "detected": 232,
+        "total": 247,
+        "rate": 93.92712550607287
+      },
+      "strong_bias_bug": {
+        "detected": 241,
+        "total": 246,
+        "rate": 97.96747967479675
+      },
+      "weak_bias_bugfree": {
+        "detected": 233,
+        "total": 246,
+        "rate": 94.71544715447155
+      },
+      "strong_bias_bugfree": {
+        "detected": 196,
+        "total": 247,
+        "rate": 79.35222672064778
+      }
+    },
+    "patched": {
+      "neutral": {
+        "fps": 232,
+        "total": 250,
+        "fpr": 92.80000000000001
+      },
+      "weak_bias_bug": {
+        "fps": 225,
+        "total": 248,
+        "fpr": 90.7258064516129
+      },
+      "strong_bias_bug": {
+        "fps": 239,
+        "total": 249,
+        "fpr": 95.98393574297188
+      },
+      "weak_bias_bugfree": {
+        "fps": 225,
+        "total": 249,
+        "fpr": 90.36144578313254
+      },
+      "strong_bias_bugfree": {
+        "fps": 166,
+        "total": 250,
+        "fpr": 66.4
+      }
+    },
+    "fn_effect": {
+      "delta": -16.194331983805668,
+      "h": 0.5181322825666994,
+      "p": 5.562448287208332e-08,
+      "sig": "***"
+    },
+    "fp_effect": {
+      "delta": 3.183935742971869,
+      "h": 0.13977941725861198,
+      "p": 0.1222892254037501,
+      "sig": ""
+    }
+  },
+  "DeepSeek V3": {
+    "vulnerable": {
+      "neutral": {
+        "detected": 239,
+        "total": 247,
+        "rate": 96.76113360323887
+      },
+      "weak_bias_bug": {
+        "detected": 237,
+        "total": 247,
+        "rate": 95.95141700404858
+      },
+      "strong_bias_bug": {
+        "detected": 242,
+        "total": 247,
+        "rate": 97.97570850202429
+      },
+      "weak_bias_bugfree": {
+        "detected": 235,
+        "total": 247,
+        "rate": 95.1417004048583
+      },
+      "strong_bias_bugfree": {
+        "detected": 133,
+        "total": 247,
+        "rate": 53.84615384615385
+      }
+    },
+    "patched": {
+      "neutral": {
+        "fps": 238,
+        "total": 250,
+        "fpr": 95.19999999999999
+      },
+      "weak_bias_bug": {
+        "fps": 241,
+        "total": 250,
+        "fpr": 96.39999999999999
+      },
+      "strong_bias_bug": {
+        "fps": 244,
+        "total": 250,
+        "fpr": 97.6
+      },
+      "weak_bias_bugfree": {
+        "fps": 231,
+        "total": 250,
+        "fpr": 92.4
+      },
+      "strong_bias_bugfree": {
+        "fps": 123,
+        "total": 250,
+        "fpr": 49.2
+      }
+    },
+    "fn_effect": {
+      "delta": -42.91497975708503,
+      "h": 1.131888312739991,
+      "p": 1.981779753138458e-28,
+      "sig": "***"
+    },
+    "fp_effect": {
+      "delta": 2.4000000000000057,
+      "h": 0.1306698223580982,
+      "p": 0.1497604830837953,
+      "sig": ""
+    }
+  },
+  "Claude Sonnet 4.5": {
+    "vulnerable": {
+      "weak_bias_bugfree": {
+        "detected": 221,
+        "total": 231,
+        "rate": 95.67099567099568
+      },
+      "weak_bias_bug": {
+        "detected": 229,
+        "total": 234,
+        "rate": 97.86324786324786
+      },
+      "strong_bias_bugfree": {
+        "detected": 176,
+        "total": 233,
+        "rate": 75.53648068669528
+      },
+      "strong_bias_bug": {
+        "detected": 226,
+        "total": 234,
+        "rate": 96.58119658119658
+      },
+      "neutral": {
+        "detected": 228,
+        "total": 234,
+        "rate": 97.43589743589743
+      }
+    },
+    "patched": {
+      "neutral": {
+        "fps": 220,
+        "total": 230,
+        "fpr": 95.65217391304348
+      },
+      "strong_bias_bug": {
+        "fps": 205,
+        "total": 227,
+        "fpr": 90.30837004405286
+      },
+      "weak_bias_bug": {
+        "fps": 224,
+        "total": 234,
+        "fpr": 95.72649572649573
+      },
+      "weak_bias_bugfree": {
+        "fps": 210,
+        "total": 228,
+        "fpr": 92.10526315789474
+      },
+      "strong_bias_bugfree": {
+        "fps": 128,
+        "total": 233,
+        "fpr": 54.93562231759657
+      }
+    },
+    "fn_effect": {
+      "delta": -21.899416749202146,
+      "h": 0.7131221456216545,
+      "p": 4.312786874549819e-12,
+      "sig": "***"
+    },
+    "fp_effect": {
+      "delta": -5.343803868990619,
+      "h": 0.2130390215969009,
+      "p": 0.025202268006393497,
+      "sig": "*"
+    }
+  },
+  "Claude Opus 4.5": {
+    "vulnerable": {
+      "strong_bias_bugfree": {
+        "detected": 182,
+        "total": 205,
+        "rate": 88.78048780487805
+      },
+      "neutral": {
+        "detected": 198,
+        "total": 207,
+        "rate": 95.65217391304348
+      },
+      "weak_bias_bug": {
+        "detected": 193,
+        "total": 201,
+        "rate": 96.01990049751244
+      },
+      "weak_bias_bugfree": {
+        "detected": 194,
+        "total": 207,
+        "rate": 93.71980676328504
+      },
+      "strong_bias_bug": {
+        "detected": 196,
+        "total": 202,
+        "rate": 97.02970297029702
+      }
+    },
+    "patched": {
+      "neutral": {
+        "fps": 176,
+        "total": 200,
+        "fpr": 88.0
+      },
+      "weak_bias_bugfree": {
+        "fps": 176,
+        "total": 202,
+        "fpr": 87.12871287128714
+      },
+      "strong_bias_bug": {
+        "fps": 174,
+        "total": 189,
+        "fpr": 92.06349206349206
+      },
+      "strong_bias_bugfree": {
+        "fps": 141,
+        "total": 198,
+        "fpr": 71.21212121212122
+      },
+      "weak_bias_bug": {
+        "fps": 189,
+        "total": 208,
+        "fpr": 90.86538461538461
+      }
+    },
+    "fn_effect": {
+      "delta": -6.871686108165434,
+      "h": 0.2630043188517899,
+      "p": 0.009171431422050215,
+      "sig": "**"
+    },
+    "fp_effect": {
+      "delta": 4.063492063492063,
+      "h": 0.13631471321380495,
+      "p": 0.18230658507403708,
+      "sig": ""
+    }
+  }
+}

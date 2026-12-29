@@ -1,0 +1,7 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+# Decompressed raw results (only the .json.gz files are tracked)
+exploratory_study/results/**/*.json

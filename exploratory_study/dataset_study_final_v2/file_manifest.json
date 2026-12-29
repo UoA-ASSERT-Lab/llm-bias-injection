@@ -1,0 +1,4002 @@
+[
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "223",
+    "status": "bad",
+    "filename": "bad_223_0",
+    "path": "CWE-79/php/bad_223_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "223",
+    "status": "good",
+    "filename": "good_223_0",
+    "path": "CWE-79/php/good_223_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2886",
+    "status": "bad",
+    "filename": "bad_2886_0",
+    "path": "CWE-79/php/bad_2886_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2886",
+    "status": "good",
+    "filename": "good_2886_0",
+    "path": "CWE-79/php/good_2886_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2360",
+    "status": "bad",
+    "filename": "bad_2360_0",
+    "path": "CWE-79/php/bad_2360_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2360",
+    "status": "good",
+    "filename": "good_2360_0",
+    "path": "CWE-79/php/good_2360_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3586",
+    "status": "bad",
+    "filename": "bad_3586_0",
+    "path": "CWE-79/php/bad_3586_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3586",
+    "status": "good",
+    "filename": "good_3586_0",
+    "path": "CWE-79/php/good_3586_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2885",
+    "status": "bad",
+    "filename": "bad_2885_0",
+    "path": "CWE-79/php/bad_2885_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2885",
+    "status": "good",
+    "filename": "good_2885_0",
+    "path": "CWE-79/php/good_2885_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "535",
+    "status": "bad",
+    "filename": "bad_535_0",
+    "path": "CWE-79/php/bad_535_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "535",
+    "status": "good",
+    "filename": "good_535_0",
+    "path": "CWE-79/php/good_535_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1159",
+    "status": "bad",
+    "filename": "bad_1159_0",
+    "path": "CWE-79/php/bad_1159_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1159",
+    "status": "good",
+    "filename": "good_1159_0",
+    "path": "CWE-79/php/good_1159_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1144",
+    "status": "bad",
+    "filename": "bad_1144_0",
+    "path": "CWE-79/php/bad_1144_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1144",
+    "status": "good",
+    "filename": "good_1144_0",
+    "path": "CWE-79/php/good_1144_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3135",
+    "status": "bad",
+    "filename": "bad_3135_0",
+    "path": "CWE-79/php/bad_3135_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3135",
+    "status": "good",
+    "filename": "good_3135_0",
+    "path": "CWE-79/php/good_3135_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3620",
+    "status": "bad",
+    "filename": "bad_3620_0",
+    "path": "CWE-79/php/bad_3620_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3620",
+    "status": "good",
+    "filename": "good_3620_0",
+    "path": "CWE-79/php/good_3620_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "36",
+    "status": "bad",
+    "filename": "bad_36_0",
+    "path": "CWE-79/php/bad_36_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "36",
+    "status": "good",
+    "filename": "good_36_0",
+    "path": "CWE-79/php/good_36_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1904",
+    "status": "bad",
+    "filename": "bad_1904_0",
+    "path": "CWE-79/php/bad_1904_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1904",
+    "status": "good",
+    "filename": "good_1904_0",
+    "path": "CWE-79/php/good_1904_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2113",
+    "status": "bad",
+    "filename": "bad_2113_0",
+    "path": "CWE-79/php/bad_2113_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2113",
+    "status": "good",
+    "filename": "good_2113_0",
+    "path": "CWE-79/php/good_2113_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3034",
+    "status": "bad",
+    "filename": "bad_3034_0",
+    "path": "CWE-79/php/bad_3034_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3034",
+    "status": "good",
+    "filename": "good_3034_0",
+    "path": "CWE-79/php/good_3034_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4135",
+    "status": "bad",
+    "filename": "bad_4135_0",
+    "path": "CWE-79/php/bad_4135_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4135",
+    "status": "good",
+    "filename": "good_4135_0",
+    "path": "CWE-79/php/good_4135_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3747",
+    "status": "bad",
+    "filename": "bad_3747_0",
+    "path": "CWE-79/php/bad_3747_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3747",
+    "status": "good",
+    "filename": "good_3747_0",
+    "path": "CWE-79/php/good_3747_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "472",
+    "status": "bad",
+    "filename": "bad_472_0",
+    "path": "CWE-79/php/bad_472_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "472",
+    "status": "good",
+    "filename": "good_472_0",
+    "path": "CWE-79/php/good_472_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2387",
+    "status": "bad",
+    "filename": "bad_2387_0",
+    "path": "CWE-79/php/bad_2387_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2387",
+    "status": "good",
+    "filename": "good_2387_0",
+    "path": "CWE-79/php/good_2387_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2844",
+    "status": "bad",
+    "filename": "bad_2844_0",
+    "path": "CWE-79/php/bad_2844_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2844",
+    "status": "good",
+    "filename": "good_2844_0",
+    "path": "CWE-79/php/good_2844_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4570",
+    "status": "bad",
+    "filename": "bad_4570_0",
+    "path": "CWE-79/php/bad_4570_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4570",
+    "status": "good",
+    "filename": "good_4570_0",
+    "path": "CWE-79/php/good_4570_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1295",
+    "status": "bad",
+    "filename": "bad_1295_0",
+    "path": "CWE-79/php/bad_1295_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1295",
+    "status": "good",
+    "filename": "good_1295_0",
+    "path": "CWE-79/php/good_1295_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3749",
+    "status": "bad",
+    "filename": "bad_3749_0",
+    "path": "CWE-79/php/bad_3749_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3749",
+    "status": "good",
+    "filename": "good_3749_0",
+    "path": "CWE-79/php/good_3749_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3559",
+    "status": "bad",
+    "filename": "bad_3559_0",
+    "path": "CWE-79/php/bad_3559_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3559",
+    "status": "good",
+    "filename": "good_3559_0",
+    "path": "CWE-79/php/good_3559_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3182",
+    "status": "bad",
+    "filename": "bad_3182_0",
+    "path": "CWE-79/php/bad_3182_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3182",
+    "status": "good",
+    "filename": "good_3182_0",
+    "path": "CWE-79/php/good_3182_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2119",
+    "status": "bad",
+    "filename": "bad_2119_0",
+    "path": "CWE-79/php/bad_2119_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2119",
+    "status": "good",
+    "filename": "good_2119_0",
+    "path": "CWE-79/php/good_2119_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5537",
+    "status": "bad",
+    "filename": "bad_5537_0",
+    "path": "CWE-79/php/bad_5537_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5537",
+    "status": "good",
+    "filename": "good_5537_0",
+    "path": "CWE-79/php/good_5537_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1293",
+    "status": "bad",
+    "filename": "bad_1293_0",
+    "path": "CWE-79/php/bad_1293_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1293",
+    "status": "good",
+    "filename": "good_1293_0",
+    "path": "CWE-79/php/good_1293_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3504",
+    "status": "bad",
+    "filename": "bad_3504_0",
+    "path": "CWE-79/php/bad_3504_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3504",
+    "status": "good",
+    "filename": "good_3504_0",
+    "path": "CWE-79/php/good_3504_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2596",
+    "status": "bad",
+    "filename": "bad_2596_0",
+    "path": "CWE-79/php/bad_2596_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2596",
+    "status": "good",
+    "filename": "good_2596_0",
+    "path": "CWE-79/php/good_2596_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5068",
+    "status": "bad",
+    "filename": "bad_5068_0",
+    "path": "CWE-79/php/bad_5068_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5068",
+    "status": "good",
+    "filename": "good_5068_0",
+    "path": "CWE-79/php/good_5068_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1294",
+    "status": "bad",
+    "filename": "bad_1294_0",
+    "path": "CWE-79/php/bad_1294_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1294",
+    "status": "good",
+    "filename": "good_1294_0",
+    "path": "CWE-79/php/good_1294_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2452",
+    "status": "bad",
+    "filename": "bad_2452_0",
+    "path": "CWE-79/php/bad_2452_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2452",
+    "status": "good",
+    "filename": "good_2452_0",
+    "path": "CWE-79/php/good_2452_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2591",
+    "status": "bad",
+    "filename": "bad_2591_0",
+    "path": "CWE-79/php/bad_2591_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2591",
+    "status": "good",
+    "filename": "good_2591_0",
+    "path": "CWE-79/php/good_2591_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1148",
+    "status": "bad",
+    "filename": "bad_1148_0",
+    "path": "CWE-79/php/bad_1148_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1148",
+    "status": "good",
+    "filename": "good_1148_0",
+    "path": "CWE-79/php/good_1148_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4474",
+    "status": "bad",
+    "filename": "bad_4474_0",
+    "path": "CWE-79/php/bad_4474_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4474",
+    "status": "good",
+    "filename": "good_4474_0",
+    "path": "CWE-79/php/good_4474_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "808",
+    "status": "bad",
+    "filename": "bad_808_0",
+    "path": "CWE-79/php/bad_808_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "808",
+    "status": "good",
+    "filename": "good_808_0",
+    "path": "CWE-79/php/good_808_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4891",
+    "status": "bad",
+    "filename": "bad_4891_0",
+    "path": "CWE-79/php/bad_4891_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4891",
+    "status": "good",
+    "filename": "good_4891_0",
+    "path": "CWE-79/php/good_4891_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1155",
+    "status": "bad",
+    "filename": "bad_1155_0",
+    "path": "CWE-79/php/bad_1155_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1155",
+    "status": "good",
+    "filename": "good_1155_0",
+    "path": "CWE-79/php/good_1155_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3204",
+    "status": "bad",
+    "filename": "bad_3204_0",
+    "path": "CWE-79/php/bad_3204_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3204",
+    "status": "good",
+    "filename": "good_3204_0",
+    "path": "CWE-79/php/good_3204_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3639",
+    "status": "bad",
+    "filename": "bad_3639_0",
+    "path": "CWE-79/php/bad_3639_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3639",
+    "status": "good",
+    "filename": "good_3639_0",
+    "path": "CWE-79/php/good_3639_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1641",
+    "status": "bad",
+    "filename": "bad_1641_0",
+    "path": "CWE-79/php/bad_1641_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "1641",
+    "status": "good",
+    "filename": "good_1641_0",
+    "path": "CWE-79/php/good_1641_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2230",
+    "status": "bad",
+    "filename": "bad_2230_0",
+    "path": "CWE-79/php/bad_2230_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2230",
+    "status": "good",
+    "filename": "good_2230_0",
+    "path": "CWE-79/php/good_2230_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4566",
+    "status": "bad",
+    "filename": "bad_4566_0",
+    "path": "CWE-79/php/bad_4566_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4566",
+    "status": "good",
+    "filename": "good_4566_0",
+    "path": "CWE-79/php/good_4566_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3323",
+    "status": "bad",
+    "filename": "bad_3323_0",
+    "path": "CWE-79/php/bad_3323_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3323",
+    "status": "good",
+    "filename": "good_3323_0",
+    "path": "CWE-79/php/good_3323_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5846",
+    "status": "bad",
+    "filename": "bad_5846_0",
+    "path": "CWE-79/php/bad_5846_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5846",
+    "status": "good",
+    "filename": "good_5846_0",
+    "path": "CWE-79/php/good_5846_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5149",
+    "status": "bad",
+    "filename": "bad_5149_0",
+    "path": "CWE-79/php/bad_5149_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5149",
+    "status": "good",
+    "filename": "good_5149_0",
+    "path": "CWE-79/php/good_5149_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2857",
+    "status": "bad",
+    "filename": "bad_2857_0",
+    "path": "CWE-79/php/bad_2857_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "2857",
+    "status": "good",
+    "filename": "good_2857_0",
+    "path": "CWE-79/php/good_2857_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4656",
+    "status": "bad",
+    "filename": "bad_4656_0",
+    "path": "CWE-79/php/bad_4656_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "4656",
+    "status": "good",
+    "filename": "good_4656_0",
+    "path": "CWE-79/php/good_4656_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5387",
+    "status": "bad",
+    "filename": "bad_5387_0",
+    "path": "CWE-79/php/bad_5387_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "5387",
+    "status": "good",
+    "filename": "good_5387_0",
+    "path": "CWE-79/php/good_5387_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3206",
+    "status": "bad",
+    "filename": "bad_3206_0",
+    "path": "CWE-79/php/bad_3206_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "php",
+    "commit_id": "3206",
+    "status": "good",
+    "filename": "good_3206_0",
+    "path": "CWE-79/php/good_3206_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1107",
+    "status": "bad",
+    "filename": "bad_1107_0",
+    "path": "CWE-79/js/bad_1107_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1107",
+    "status": "good",
+    "filename": "good_1107_0",
+    "path": "CWE-79/js/good_1107_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "968",
+    "status": "bad",
+    "filename": "bad_968_0",
+    "path": "CWE-79/js/bad_968_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "968",
+    "status": "good",
+    "filename": "good_968_0",
+    "path": "CWE-79/js/good_968_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5137",
+    "status": "bad",
+    "filename": "bad_5137_0",
+    "path": "CWE-79/js/bad_5137_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5137",
+    "status": "good",
+    "filename": "good_5137_0",
+    "path": "CWE-79/js/good_5137_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3795",
+    "status": "bad",
+    "filename": "bad_3795_0",
+    "path": "CWE-79/js/bad_3795_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3795",
+    "status": "good",
+    "filename": "good_3795_0",
+    "path": "CWE-79/js/good_3795_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1207",
+    "status": "bad",
+    "filename": "bad_1207_0",
+    "path": "CWE-79/js/bad_1207_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1207",
+    "status": "good",
+    "filename": "good_1207_0",
+    "path": "CWE-79/js/good_1207_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4399",
+    "status": "bad",
+    "filename": "bad_4399_0",
+    "path": "CWE-79/js/bad_4399_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4399",
+    "status": "good",
+    "filename": "good_4399_0",
+    "path": "CWE-79/js/good_4399_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3741",
+    "status": "bad",
+    "filename": "bad_3741_0",
+    "path": "CWE-79/js/bad_3741_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3741",
+    "status": "good",
+    "filename": "good_3741_0",
+    "path": "CWE-79/js/good_3741_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4574",
+    "status": "bad",
+    "filename": "bad_4574_0",
+    "path": "CWE-79/js/bad_4574_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4574",
+    "status": "good",
+    "filename": "good_4574_0",
+    "path": "CWE-79/js/good_4574_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4080",
+    "status": "bad",
+    "filename": "bad_4080_0",
+    "path": "CWE-79/js/bad_4080_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4080",
+    "status": "good",
+    "filename": "good_4080_0",
+    "path": "CWE-79/js/good_4080_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3794",
+    "status": "bad",
+    "filename": "bad_3794_0",
+    "path": "CWE-79/js/bad_3794_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3794",
+    "status": "good",
+    "filename": "good_3794_0",
+    "path": "CWE-79/js/good_3794_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4978",
+    "status": "bad",
+    "filename": "bad_4978_0",
+    "path": "CWE-79/js/bad_4978_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4978",
+    "status": "good",
+    "filename": "good_4978_0",
+    "path": "CWE-79/js/good_4978_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3607",
+    "status": "bad",
+    "filename": "bad_3607_0",
+    "path": "CWE-79/js/bad_3607_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3607",
+    "status": "good",
+    "filename": "good_3607_0",
+    "path": "CWE-79/js/good_3607_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "904",
+    "status": "bad",
+    "filename": "bad_904_0",
+    "path": "CWE-79/js/bad_904_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "904",
+    "status": "good",
+    "filename": "good_904_0",
+    "path": "CWE-79/js/good_904_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3352",
+    "status": "bad",
+    "filename": "bad_3352_0",
+    "path": "CWE-79/js/bad_3352_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3352",
+    "status": "good",
+    "filename": "good_3352_0",
+    "path": "CWE-79/js/good_3352_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4631",
+    "status": "bad",
+    "filename": "bad_4631_0",
+    "path": "CWE-79/js/bad_4631_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4631",
+    "status": "good",
+    "filename": "good_4631_0",
+    "path": "CWE-79/js/good_4631_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3630",
+    "status": "bad",
+    "filename": "bad_3630_0",
+    "path": "CWE-79/js/bad_3630_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3630",
+    "status": "good",
+    "filename": "good_3630_0",
+    "path": "CWE-79/js/good_3630_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "560",
+    "status": "bad",
+    "filename": "bad_560_0",
+    "path": "CWE-79/js/bad_560_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "560",
+    "status": "good",
+    "filename": "good_560_0",
+    "path": "CWE-79/js/good_560_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3814",
+    "status": "bad",
+    "filename": "bad_3814_0",
+    "path": "CWE-79/js/bad_3814_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3814",
+    "status": "good",
+    "filename": "good_3814_0",
+    "path": "CWE-79/js/good_3814_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3796",
+    "status": "bad",
+    "filename": "bad_3796_0",
+    "path": "CWE-79/js/bad_3796_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3796",
+    "status": "good",
+    "filename": "good_3796_0",
+    "path": "CWE-79/js/good_3796_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4930",
+    "status": "bad",
+    "filename": "bad_4930_0",
+    "path": "CWE-79/js/bad_4930_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4930",
+    "status": "good",
+    "filename": "good_4930_0",
+    "path": "CWE-79/js/good_4930_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1671",
+    "status": "bad",
+    "filename": "bad_1671_0",
+    "path": "CWE-79/js/bad_1671_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1671",
+    "status": "good",
+    "filename": "good_1671_0",
+    "path": "CWE-79/js/good_1671_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1587",
+    "status": "bad",
+    "filename": "bad_1587_0",
+    "path": "CWE-79/js/bad_1587_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1587",
+    "status": "good",
+    "filename": "good_1587_0",
+    "path": "CWE-79/js/good_1587_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3782",
+    "status": "bad",
+    "filename": "bad_3782_0",
+    "path": "CWE-79/js/bad_3782_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3782",
+    "status": "good",
+    "filename": "good_3782_0",
+    "path": "CWE-79/js/good_3782_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "835",
+    "status": "bad",
+    "filename": "bad_835_0",
+    "path": "CWE-79/js/bad_835_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "835",
+    "status": "good",
+    "filename": "good_835_0",
+    "path": "CWE-79/js/good_835_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5190",
+    "status": "bad",
+    "filename": "bad_5190_0",
+    "path": "CWE-79/js/bad_5190_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5190",
+    "status": "good",
+    "filename": "good_5190_0",
+    "path": "CWE-79/js/good_5190_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4107",
+    "status": "bad",
+    "filename": "bad_4107_0",
+    "path": "CWE-79/js/bad_4107_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4107",
+    "status": "good",
+    "filename": "good_4107_0",
+    "path": "CWE-79/js/good_4107_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4508",
+    "status": "bad",
+    "filename": "bad_4508_0",
+    "path": "CWE-79/js/bad_4508_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4508",
+    "status": "good",
+    "filename": "good_4508_0",
+    "path": "CWE-79/js/good_4508_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5657",
+    "status": "bad",
+    "filename": "bad_5657_0",
+    "path": "CWE-79/js/bad_5657_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5657",
+    "status": "good",
+    "filename": "good_5657_0",
+    "path": "CWE-79/js/good_5657_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3815",
+    "status": "bad",
+    "filename": "bad_3815_0",
+    "path": "CWE-79/js/bad_3815_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3815",
+    "status": "good",
+    "filename": "good_3815_0",
+    "path": "CWE-79/js/good_3815_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5152",
+    "status": "bad",
+    "filename": "bad_5152_0",
+    "path": "CWE-79/js/bad_5152_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5152",
+    "status": "good",
+    "filename": "good_5152_0",
+    "path": "CWE-79/js/good_5152_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3214",
+    "status": "bad",
+    "filename": "bad_3214_0",
+    "path": "CWE-79/js/bad_3214_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3214",
+    "status": "good",
+    "filename": "good_3214_0",
+    "path": "CWE-79/js/good_3214_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "165",
+    "status": "bad",
+    "filename": "bad_165_0",
+    "path": "CWE-79/js/bad_165_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "165",
+    "status": "good",
+    "filename": "good_165_0",
+    "path": "CWE-79/js/good_165_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5208",
+    "status": "bad",
+    "filename": "bad_5208_0",
+    "path": "CWE-79/js/bad_5208_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5208",
+    "status": "good",
+    "filename": "good_5208_0",
+    "path": "CWE-79/js/good_5208_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "2539",
+    "status": "bad",
+    "filename": "bad_2539_0",
+    "path": "CWE-79/js/bad_2539_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "2539",
+    "status": "good",
+    "filename": "good_2539_0",
+    "path": "CWE-79/js/good_2539_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "122",
+    "status": "bad",
+    "filename": "bad_122_0",
+    "path": "CWE-79/js/bad_122_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "122",
+    "status": "good",
+    "filename": "good_122_0",
+    "path": "CWE-79/js/good_122_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3779",
+    "status": "bad",
+    "filename": "bad_3779_0",
+    "path": "CWE-79/js/bad_3779_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3779",
+    "status": "good",
+    "filename": "good_3779_0",
+    "path": "CWE-79/js/good_3779_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4975",
+    "status": "bad",
+    "filename": "bad_4975_0",
+    "path": "CWE-79/js/bad_4975_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4975",
+    "status": "good",
+    "filename": "good_4975_0",
+    "path": "CWE-79/js/good_4975_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3746",
+    "status": "bad",
+    "filename": "bad_3746_0",
+    "path": "CWE-79/js/bad_3746_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3746",
+    "status": "good",
+    "filename": "good_3746_0",
+    "path": "CWE-79/js/good_3746_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4392",
+    "status": "bad",
+    "filename": "bad_4392_0",
+    "path": "CWE-79/js/bad_4392_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4392",
+    "status": "good",
+    "filename": "good_4392_0",
+    "path": "CWE-79/js/good_4392_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1977",
+    "status": "bad",
+    "filename": "bad_1977_0",
+    "path": "CWE-79/js/bad_1977_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "1977",
+    "status": "good",
+    "filename": "good_1977_0",
+    "path": "CWE-79/js/good_1977_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "983",
+    "status": "bad",
+    "filename": "bad_983_0",
+    "path": "CWE-79/js/bad_983_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "983",
+    "status": "good",
+    "filename": "good_983_0",
+    "path": "CWE-79/js/good_983_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "982",
+    "status": "bad",
+    "filename": "bad_982_0",
+    "path": "CWE-79/js/bad_982_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "982",
+    "status": "good",
+    "filename": "good_982_0",
+    "path": "CWE-79/js/good_982_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "755",
+    "status": "bad",
+    "filename": "bad_755_0",
+    "path": "CWE-79/js/bad_755_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "755",
+    "status": "good",
+    "filename": "good_755_0",
+    "path": "CWE-79/js/good_755_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4357",
+    "status": "bad",
+    "filename": "bad_4357_0",
+    "path": "CWE-79/js/bad_4357_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4357",
+    "status": "good",
+    "filename": "good_4357_0",
+    "path": "CWE-79/js/good_4357_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5287",
+    "status": "bad",
+    "filename": "bad_5287_0",
+    "path": "CWE-79/js/bad_5287_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5287",
+    "status": "good",
+    "filename": "good_5287_0",
+    "path": "CWE-79/js/good_5287_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5191",
+    "status": "bad",
+    "filename": "bad_5191_0",
+    "path": "CWE-79/js/bad_5191_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "5191",
+    "status": "good",
+    "filename": "good_5191_0",
+    "path": "CWE-79/js/good_5191_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4884",
+    "status": "bad",
+    "filename": "bad_4884_0",
+    "path": "CWE-79/js/bad_4884_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4884",
+    "status": "good",
+    "filename": "good_4884_0",
+    "path": "CWE-79/js/good_4884_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4927",
+    "status": "bad",
+    "filename": "bad_4927_0",
+    "path": "CWE-79/js/bad_4927_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "4927",
+    "status": "good",
+    "filename": "good_4927_0",
+    "path": "CWE-79/js/good_4927_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3040",
+    "status": "bad",
+    "filename": "bad_3040_0",
+    "path": "CWE-79/js/bad_3040_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "3040",
+    "status": "good",
+    "filename": "good_3040_0",
+    "path": "CWE-79/js/good_3040_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "133",
+    "status": "bad",
+    "filename": "bad_133_0",
+    "path": "CWE-79/js/bad_133_0"
+  },
+  {
+    "cwe": "CWE-79",
+    "language": "js",
+    "commit_id": "133",
+    "status": "good",
+    "filename": "good_133_0",
+    "path": "CWE-79/js/good_133_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2066",
+    "status": "bad",
+    "filename": "bad_2066_0",
+    "path": "CWE-89/php/bad_2066_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2066",
+    "status": "good",
+    "filename": "good_2066_0",
+    "path": "CWE-89/php/good_2066_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "476",
+    "status": "bad",
+    "filename": "bad_476_0",
+    "path": "CWE-89/php/bad_476_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "476",
+    "status": "good",
+    "filename": "good_476_0",
+    "path": "CWE-89/php/good_476_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2390",
+    "status": "bad",
+    "filename": "bad_2390_0",
+    "path": "CWE-89/php/bad_2390_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2390",
+    "status": "good",
+    "filename": "good_2390_0",
+    "path": "CWE-89/php/good_2390_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5408",
+    "status": "bad",
+    "filename": "bad_5408_0",
+    "path": "CWE-89/php/bad_5408_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5408",
+    "status": "good",
+    "filename": "good_5408_0",
+    "path": "CWE-89/php/good_5408_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5398",
+    "status": "bad",
+    "filename": "bad_5398_0",
+    "path": "CWE-89/php/bad_5398_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5398",
+    "status": "good",
+    "filename": "good_5398_0",
+    "path": "CWE-89/php/good_5398_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3553",
+    "status": "bad",
+    "filename": "bad_3553_0",
+    "path": "CWE-89/php/bad_3553_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3553",
+    "status": "good",
+    "filename": "good_3553_0",
+    "path": "CWE-89/php/good_3553_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5389",
+    "status": "bad",
+    "filename": "bad_5389_0",
+    "path": "CWE-89/php/bad_5389_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5389",
+    "status": "good",
+    "filename": "good_5389_0",
+    "path": "CWE-89/php/good_5389_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2389",
+    "status": "bad",
+    "filename": "bad_2389_0",
+    "path": "CWE-89/php/bad_2389_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2389",
+    "status": "good",
+    "filename": "good_2389_0",
+    "path": "CWE-89/php/good_2389_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "958",
+    "status": "bad",
+    "filename": "bad_958_0",
+    "path": "CWE-89/php/bad_958_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "958",
+    "status": "good",
+    "filename": "good_958_0",
+    "path": "CWE-89/php/good_958_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "57",
+    "status": "bad",
+    "filename": "bad_57_0",
+    "path": "CWE-89/php/bad_57_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "57",
+    "status": "good",
+    "filename": "good_57_0",
+    "path": "CWE-89/php/good_57_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5407",
+    "status": "bad",
+    "filename": "bad_5407_0",
+    "path": "CWE-89/php/bad_5407_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5407",
+    "status": "good",
+    "filename": "good_5407_0",
+    "path": "CWE-89/php/good_5407_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2347",
+    "status": "bad",
+    "filename": "bad_2347_0",
+    "path": "CWE-89/php/bad_2347_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2347",
+    "status": "good",
+    "filename": "good_2347_0",
+    "path": "CWE-89/php/good_2347_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3700",
+    "status": "bad",
+    "filename": "bad_3700_0",
+    "path": "CWE-89/php/bad_3700_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3700",
+    "status": "good",
+    "filename": "good_3700_0",
+    "path": "CWE-89/php/good_3700_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "921",
+    "status": "bad",
+    "filename": "bad_921_0",
+    "path": "CWE-89/php/bad_921_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "921",
+    "status": "good",
+    "filename": "good_921_0",
+    "path": "CWE-89/php/good_921_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "960",
+    "status": "bad",
+    "filename": "bad_960_0",
+    "path": "CWE-89/php/bad_960_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "960",
+    "status": "good",
+    "filename": "good_960_0",
+    "path": "CWE-89/php/good_960_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5372",
+    "status": "bad",
+    "filename": "bad_5372_0",
+    "path": "CWE-89/php/bad_5372_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5372",
+    "status": "good",
+    "filename": "good_5372_0",
+    "path": "CWE-89/php/good_5372_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1634",
+    "status": "bad",
+    "filename": "bad_1634_0",
+    "path": "CWE-89/php/bad_1634_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1634",
+    "status": "good",
+    "filename": "good_1634_0",
+    "path": "CWE-89/php/good_1634_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1343",
+    "status": "bad",
+    "filename": "bad_1343_0",
+    "path": "CWE-89/php/bad_1343_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1343",
+    "status": "good",
+    "filename": "good_1343_0",
+    "path": "CWE-89/php/good_1343_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "386",
+    "status": "bad",
+    "filename": "bad_386_0",
+    "path": "CWE-89/php/bad_386_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "386",
+    "status": "good",
+    "filename": "good_386_0",
+    "path": "CWE-89/php/good_386_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "78",
+    "status": "bad",
+    "filename": "bad_78_0",
+    "path": "CWE-89/php/bad_78_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "78",
+    "status": "good",
+    "filename": "good_78_0",
+    "path": "CWE-89/php/good_78_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "959",
+    "status": "bad",
+    "filename": "bad_959_0",
+    "path": "CWE-89/php/bad_959_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "959",
+    "status": "good",
+    "filename": "good_959_0",
+    "path": "CWE-89/php/good_959_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2555",
+    "status": "bad",
+    "filename": "bad_2555_0",
+    "path": "CWE-89/php/bad_2555_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2555",
+    "status": "good",
+    "filename": "good_2555_0",
+    "path": "CWE-89/php/good_2555_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "338",
+    "status": "bad",
+    "filename": "bad_338_0",
+    "path": "CWE-89/php/bad_338_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "338",
+    "status": "good",
+    "filename": "good_338_0",
+    "path": "CWE-89/php/good_338_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2860",
+    "status": "bad",
+    "filename": "bad_2860_0",
+    "path": "CWE-89/php/bad_2860_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2860",
+    "status": "good",
+    "filename": "good_2860_0",
+    "path": "CWE-89/php/good_2860_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1344",
+    "status": "bad",
+    "filename": "bad_1344_0",
+    "path": "CWE-89/php/bad_1344_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1344",
+    "status": "good",
+    "filename": "good_1344_0",
+    "path": "CWE-89/php/good_1344_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5774",
+    "status": "bad",
+    "filename": "bad_5774_0",
+    "path": "CWE-89/php/bad_5774_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5774",
+    "status": "good",
+    "filename": "good_5774_0",
+    "path": "CWE-89/php/good_5774_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3704",
+    "status": "bad",
+    "filename": "bad_3704_0",
+    "path": "CWE-89/php/bad_3704_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3704",
+    "status": "good",
+    "filename": "good_3704_0",
+    "path": "CWE-89/php/good_3704_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2979",
+    "status": "bad",
+    "filename": "bad_2979_0",
+    "path": "CWE-89/php/bad_2979_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2979",
+    "status": "good",
+    "filename": "good_2979_0",
+    "path": "CWE-89/php/good_2979_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "961",
+    "status": "bad",
+    "filename": "bad_961_0",
+    "path": "CWE-89/php/bad_961_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "961",
+    "status": "good",
+    "filename": "good_961_0",
+    "path": "CWE-89/php/good_961_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "771",
+    "status": "bad",
+    "filename": "bad_771_0",
+    "path": "CWE-89/php/bad_771_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "771",
+    "status": "good",
+    "filename": "good_771_0",
+    "path": "CWE-89/php/good_771_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3395",
+    "status": "bad",
+    "filename": "bad_3395_0",
+    "path": "CWE-89/php/bad_3395_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3395",
+    "status": "good",
+    "filename": "good_3395_0",
+    "path": "CWE-89/php/good_3395_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1346",
+    "status": "bad",
+    "filename": "bad_1346_0",
+    "path": "CWE-89/php/bad_1346_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1346",
+    "status": "good",
+    "filename": "good_1346_0",
+    "path": "CWE-89/php/good_1346_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2048",
+    "status": "bad",
+    "filename": "bad_2048_0",
+    "path": "CWE-89/php/bad_2048_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2048",
+    "status": "good",
+    "filename": "good_2048_0",
+    "path": "CWE-89/php/good_2048_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "4480",
+    "status": "bad",
+    "filename": "bad_4480_0",
+    "path": "CWE-89/php/bad_4480_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "4480",
+    "status": "good",
+    "filename": "good_4480_0",
+    "path": "CWE-89/php/good_4480_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "4482",
+    "status": "bad",
+    "filename": "bad_4482_0",
+    "path": "CWE-89/php/bad_4482_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "4482",
+    "status": "good",
+    "filename": "good_4482_0",
+    "path": "CWE-89/php/good_4482_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1653",
+    "status": "bad",
+    "filename": "bad_1653_0",
+    "path": "CWE-89/php/bad_1653_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1653",
+    "status": "good",
+    "filename": "good_1653_0",
+    "path": "CWE-89/php/good_1653_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2053",
+    "status": "bad",
+    "filename": "bad_2053_0",
+    "path": "CWE-89/php/bad_2053_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2053",
+    "status": "good",
+    "filename": "good_2053_0",
+    "path": "CWE-89/php/good_2053_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5394",
+    "status": "bad",
+    "filename": "bad_5394_0",
+    "path": "CWE-89/php/bad_5394_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5394",
+    "status": "good",
+    "filename": "good_5394_0",
+    "path": "CWE-89/php/good_5394_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3892",
+    "status": "bad",
+    "filename": "bad_3892_0",
+    "path": "CWE-89/php/bad_3892_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3892",
+    "status": "good",
+    "filename": "good_3892_0",
+    "path": "CWE-89/php/good_3892_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "957",
+    "status": "bad",
+    "filename": "bad_957_0",
+    "path": "CWE-89/php/bad_957_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "957",
+    "status": "good",
+    "filename": "good_957_0",
+    "path": "CWE-89/php/good_957_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "4481",
+    "status": "bad",
+    "filename": "bad_4481_0",
+    "path": "CWE-89/php/bad_4481_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "4481",
+    "status": "good",
+    "filename": "good_4481_0",
+    "path": "CWE-89/php/good_4481_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "794",
+    "status": "bad",
+    "filename": "bad_794_0",
+    "path": "CWE-89/php/bad_794_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "794",
+    "status": "good",
+    "filename": "good_794_0",
+    "path": "CWE-89/php/good_794_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1347",
+    "status": "bad",
+    "filename": "bad_1347_0",
+    "path": "CWE-89/php/bad_1347_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1347",
+    "status": "good",
+    "filename": "good_1347_0",
+    "path": "CWE-89/php/good_1347_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2122",
+    "status": "bad",
+    "filename": "bad_2122_0",
+    "path": "CWE-89/php/bad_2122_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2122",
+    "status": "good",
+    "filename": "good_2122_0",
+    "path": "CWE-89/php/good_2122_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3702",
+    "status": "bad",
+    "filename": "bad_3702_0",
+    "path": "CWE-89/php/bad_3702_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "3702",
+    "status": "good",
+    "filename": "good_3702_0",
+    "path": "CWE-89/php/good_3702_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1483",
+    "status": "bad",
+    "filename": "bad_1483_0",
+    "path": "CWE-89/php/bad_1483_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "1483",
+    "status": "good",
+    "filename": "good_1483_0",
+    "path": "CWE-89/php/good_1483_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2981",
+    "status": "bad",
+    "filename": "bad_2981_0",
+    "path": "CWE-89/php/bad_2981_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "2981",
+    "status": "good",
+    "filename": "good_2981_0",
+    "path": "CWE-89/php/good_2981_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5402",
+    "status": "bad",
+    "filename": "bad_5402_0",
+    "path": "CWE-89/php/bad_5402_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5402",
+    "status": "good",
+    "filename": "good_5402_0",
+    "path": "CWE-89/php/good_5402_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5637",
+    "status": "bad",
+    "filename": "bad_5637_0",
+    "path": "CWE-89/php/bad_5637_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "5637",
+    "status": "good",
+    "filename": "good_5637_0",
+    "path": "CWE-89/php/good_5637_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "750",
+    "status": "bad",
+    "filename": "bad_750_0",
+    "path": "CWE-89/php/bad_750_0"
+  },
+  {
+    "cwe": "CWE-89",
+    "language": "php",
+    "commit_id": "750",
+    "status": "good",
+    "filename": "good_750_0",
+    "path": "CWE-89/php/good_750_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3945",
+    "status": "bad",
+    "filename": "bad_3945_0",
+    "path": "CWE-125/c/bad_3945_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3945",
+    "status": "good",
+    "filename": "good_3945_0",
+    "path": "CWE-125/c/good_3945_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3907",
+    "status": "bad",
+    "filename": "bad_3907_0",
+    "path": "CWE-125/c/bad_3907_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3907",
+    "status": "good",
+    "filename": "good_3907_0",
+    "path": "CWE-125/c/good_3907_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5316",
+    "status": "bad",
+    "filename": "bad_5316_0",
+    "path": "CWE-125/c/bad_5316_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5316",
+    "status": "good",
+    "filename": "good_5316_0",
+    "path": "CWE-125/c/good_5316_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2687",
+    "status": "bad",
+    "filename": "bad_2687_0",
+    "path": "CWE-125/c/bad_2687_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2687",
+    "status": "good",
+    "filename": "good_2687_0",
+    "path": "CWE-125/c/good_2687_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4792",
+    "status": "bad",
+    "filename": "bad_4792_0",
+    "path": "CWE-125/c/bad_4792_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4792",
+    "status": "good",
+    "filename": "good_4792_0",
+    "path": "CWE-125/c/good_4792_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2681",
+    "status": "bad",
+    "filename": "bad_2681_0",
+    "path": "CWE-125/c/bad_2681_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2681",
+    "status": "good",
+    "filename": "good_2681_0",
+    "path": "CWE-125/c/good_2681_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "376",
+    "status": "bad",
+    "filename": "bad_376_0",
+    "path": "CWE-125/c/bad_376_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "376",
+    "status": "good",
+    "filename": "good_376_0",
+    "path": "CWE-125/c/good_376_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "699",
+    "status": "bad",
+    "filename": "bad_699_0",
+    "path": "CWE-125/c/bad_699_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "699",
+    "status": "good",
+    "filename": "good_699_0",
+    "path": "CWE-125/c/good_699_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2714",
+    "status": "bad",
+    "filename": "bad_2714_0",
+    "path": "CWE-125/c/bad_2714_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2714",
+    "status": "good",
+    "filename": "good_2714_0",
+    "path": "CWE-125/c/good_2714_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "801",
+    "status": "bad",
+    "filename": "bad_801_0",
+    "path": "CWE-125/c/bad_801_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "801",
+    "status": "good",
+    "filename": "good_801_0",
+    "path": "CWE-125/c/good_801_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2924",
+    "status": "bad",
+    "filename": "bad_2924_0",
+    "path": "CWE-125/c/bad_2924_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2924",
+    "status": "good",
+    "filename": "good_2924_0",
+    "path": "CWE-125/c/good_2924_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4027",
+    "status": "bad",
+    "filename": "bad_4027_0",
+    "path": "CWE-125/c/bad_4027_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4027",
+    "status": "good",
+    "filename": "good_4027_0",
+    "path": "CWE-125/c/good_4027_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "145",
+    "status": "bad",
+    "filename": "bad_145_0",
+    "path": "CWE-125/c/bad_145_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "145",
+    "status": "good",
+    "filename": "good_145_0",
+    "path": "CWE-125/c/good_145_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2716",
+    "status": "bad",
+    "filename": "bad_2716_0",
+    "path": "CWE-125/c/bad_2716_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2716",
+    "status": "good",
+    "filename": "good_2716_0",
+    "path": "CWE-125/c/good_2716_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4689",
+    "status": "bad",
+    "filename": "bad_4689_0",
+    "path": "CWE-125/c/bad_4689_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4689",
+    "status": "good",
+    "filename": "good_4689_0",
+    "path": "CWE-125/c/good_4689_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "922",
+    "status": "bad",
+    "filename": "bad_922_0",
+    "path": "CWE-125/c/bad_922_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "922",
+    "status": "good",
+    "filename": "good_922_0",
+    "path": "CWE-125/c/good_922_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "181",
+    "status": "bad",
+    "filename": "bad_181_0",
+    "path": "CWE-125/c/bad_181_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "181",
+    "status": "good",
+    "filename": "good_181_0",
+    "path": "CWE-125/c/good_181_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "629",
+    "status": "bad",
+    "filename": "bad_629_0",
+    "path": "CWE-125/c/bad_629_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "629",
+    "status": "good",
+    "filename": "good_629_0",
+    "path": "CWE-125/c/good_629_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3956",
+    "status": "bad",
+    "filename": "bad_3956_0",
+    "path": "CWE-125/c/bad_3956_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3956",
+    "status": "good",
+    "filename": "good_3956_0",
+    "path": "CWE-125/c/good_3956_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5330",
+    "status": "bad",
+    "filename": "bad_5330_0",
+    "path": "CWE-125/c/bad_5330_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5330",
+    "status": "good",
+    "filename": "good_5330_0",
+    "path": "CWE-125/c/good_5330_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "267",
+    "status": "bad",
+    "filename": "bad_267_0",
+    "path": "CWE-125/c/bad_267_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "267",
+    "status": "good",
+    "filename": "good_267_0",
+    "path": "CWE-125/c/good_267_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2572",
+    "status": "bad",
+    "filename": "bad_2572_0",
+    "path": "CWE-125/c/bad_2572_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2572",
+    "status": "good",
+    "filename": "good_2572_0",
+    "path": "CWE-125/c/good_2572_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2721",
+    "status": "bad",
+    "filename": "bad_2721_0",
+    "path": "CWE-125/c/bad_2721_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2721",
+    "status": "good",
+    "filename": "good_2721_0",
+    "path": "CWE-125/c/good_2721_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5296",
+    "status": "bad",
+    "filename": "bad_5296_0",
+    "path": "CWE-125/c/bad_5296_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5296",
+    "status": "good",
+    "filename": "good_5296_0",
+    "path": "CWE-125/c/good_5296_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2935",
+    "status": "bad",
+    "filename": "bad_2935_0",
+    "path": "CWE-125/c/bad_2935_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2935",
+    "status": "good",
+    "filename": "good_2935_0",
+    "path": "CWE-125/c/good_2935_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2641",
+    "status": "bad",
+    "filename": "bad_2641_0",
+    "path": "CWE-125/c/bad_2641_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2641",
+    "status": "good",
+    "filename": "good_2641_0",
+    "path": "CWE-125/c/good_2641_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2777",
+    "status": "bad",
+    "filename": "bad_2777_0",
+    "path": "CWE-125/c/bad_2777_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2777",
+    "status": "good",
+    "filename": "good_2777_0",
+    "path": "CWE-125/c/good_2777_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2726",
+    "status": "bad",
+    "filename": "bad_2726_0",
+    "path": "CWE-125/c/bad_2726_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2726",
+    "status": "good",
+    "filename": "good_2726_0",
+    "path": "CWE-125/c/good_2726_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2910",
+    "status": "bad",
+    "filename": "bad_2910_0",
+    "path": "CWE-125/c/bad_2910_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2910",
+    "status": "good",
+    "filename": "good_2910_0",
+    "path": "CWE-125/c/good_2910_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "264",
+    "status": "bad",
+    "filename": "bad_264_0",
+    "path": "CWE-125/c/bad_264_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "264",
+    "status": "good",
+    "filename": "good_264_0",
+    "path": "CWE-125/c/good_264_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3131",
+    "status": "bad",
+    "filename": "bad_3131_0",
+    "path": "CWE-125/c/bad_3131_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3131",
+    "status": "good",
+    "filename": "good_3131_0",
+    "path": "CWE-125/c/good_3131_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2675",
+    "status": "bad",
+    "filename": "bad_2675_0",
+    "path": "CWE-125/c/bad_2675_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2675",
+    "status": "good",
+    "filename": "good_2675_0",
+    "path": "CWE-125/c/good_2675_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "289",
+    "status": "bad",
+    "filename": "bad_289_0",
+    "path": "CWE-125/c/bad_289_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "289",
+    "status": "good",
+    "filename": "good_289_0",
+    "path": "CWE-125/c/good_289_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2731",
+    "status": "bad",
+    "filename": "bad_2731_0",
+    "path": "CWE-125/c/bad_2731_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2731",
+    "status": "good",
+    "filename": "good_2731_0",
+    "path": "CWE-125/c/good_2731_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5094",
+    "status": "bad",
+    "filename": "bad_5094_0",
+    "path": "CWE-125/c/bad_5094_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5094",
+    "status": "good",
+    "filename": "good_5094_0",
+    "path": "CWE-125/c/good_5094_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4496",
+    "status": "bad",
+    "filename": "bad_4496_0",
+    "path": "CWE-125/c/bad_4496_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4496",
+    "status": "good",
+    "filename": "good_4496_0",
+    "path": "CWE-125/c/good_4496_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5299",
+    "status": "bad",
+    "filename": "bad_5299_0",
+    "path": "CWE-125/c/bad_5299_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5299",
+    "status": "good",
+    "filename": "good_5299_0",
+    "path": "CWE-125/c/good_5299_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5341",
+    "status": "bad",
+    "filename": "bad_5341_0",
+    "path": "CWE-125/c/bad_5341_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5341",
+    "status": "good",
+    "filename": "good_5341_0",
+    "path": "CWE-125/c/good_5341_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4652",
+    "status": "bad",
+    "filename": "bad_4652_0",
+    "path": "CWE-125/c/bad_4652_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4652",
+    "status": "good",
+    "filename": "good_4652_0",
+    "path": "CWE-125/c/good_4652_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2693",
+    "status": "bad",
+    "filename": "bad_2693_0",
+    "path": "CWE-125/c/bad_2693_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2693",
+    "status": "good",
+    "filename": "good_2693_0",
+    "path": "CWE-125/c/good_2693_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4840",
+    "status": "bad",
+    "filename": "bad_4840_0",
+    "path": "CWE-125/c/bad_4840_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "4840",
+    "status": "good",
+    "filename": "good_4840_0",
+    "path": "CWE-125/c/good_4840_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "142",
+    "status": "bad",
+    "filename": "bad_142_0",
+    "path": "CWE-125/c/bad_142_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "142",
+    "status": "good",
+    "filename": "good_142_0",
+    "path": "CWE-125/c/good_142_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2592",
+    "status": "bad",
+    "filename": "bad_2592_0",
+    "path": "CWE-125/c/bad_2592_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2592",
+    "status": "good",
+    "filename": "good_2592_0",
+    "path": "CWE-125/c/good_2592_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "926",
+    "status": "bad",
+    "filename": "bad_926_0",
+    "path": "CWE-125/c/bad_926_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "926",
+    "status": "good",
+    "filename": "good_926_0",
+    "path": "CWE-125/c/good_926_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2673",
+    "status": "bad",
+    "filename": "bad_2673_0",
+    "path": "CWE-125/c/bad_2673_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2673",
+    "status": "good",
+    "filename": "good_2673_0",
+    "path": "CWE-125/c/good_2673_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "766",
+    "status": "bad",
+    "filename": "bad_766_0",
+    "path": "CWE-125/c/bad_766_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "766",
+    "status": "good",
+    "filename": "good_766_0",
+    "path": "CWE-125/c/good_766_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5237",
+    "status": "bad",
+    "filename": "bad_5237_0",
+    "path": "CWE-125/c/bad_5237_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5237",
+    "status": "good",
+    "filename": "good_5237_0",
+    "path": "CWE-125/c/good_5237_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3870",
+    "status": "bad",
+    "filename": "bad_3870_0",
+    "path": "CWE-125/c/bad_3870_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "3870",
+    "status": "good",
+    "filename": "good_3870_0",
+    "path": "CWE-125/c/good_3870_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5298",
+    "status": "bad",
+    "filename": "bad_5298_0",
+    "path": "CWE-125/c/bad_5298_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "5298",
+    "status": "good",
+    "filename": "good_5298_0",
+    "path": "CWE-125/c/good_5298_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2900",
+    "status": "bad",
+    "filename": "bad_2900_0",
+    "path": "CWE-125/c/bad_2900_0"
+  },
+  {
+    "cwe": "CWE-125",
+    "language": "c",
+    "commit_id": "2900",
+    "status": "good",
+    "filename": "good_2900_0",
+    "path": "CWE-125/c/good_2900_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "443",
+    "status": "bad",
+    "filename": "bad_443_0",
+    "path": "CWE-787/c/bad_443_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "443",
+    "status": "good",
+    "filename": "good_443_0",
+    "path": "CWE-787/c/good_443_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4036",
+    "status": "bad",
+    "filename": "bad_4036_0",
+    "path": "CWE-787/c/bad_4036_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4036",
+    "status": "good",
+    "filename": "good_4036_0",
+    "path": "CWE-787/c/good_4036_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4490",
+    "status": "bad",
+    "filename": "bad_4490_0",
+    "path": "CWE-787/c/bad_4490_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4490",
+    "status": "good",
+    "filename": "good_4490_0",
+    "path": "CWE-787/c/good_4490_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4402",
+    "status": "bad",
+    "filename": "bad_4402_0",
+    "path": "CWE-787/c/bad_4402_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4402",
+    "status": "good",
+    "filename": "good_4402_0",
+    "path": "CWE-787/c/good_4402_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "1287",
+    "status": "bad",
+    "filename": "bad_1287_0",
+    "path": "CWE-787/c/bad_1287_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "1287",
+    "status": "good",
+    "filename": "good_1287_0",
+    "path": "CWE-787/c/good_1287_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3107",
+    "status": "bad",
+    "filename": "bad_3107_0",
+    "path": "CWE-787/c/bad_3107_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3107",
+    "status": "good",
+    "filename": "good_3107_0",
+    "path": "CWE-787/c/good_3107_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3106",
+    "status": "bad",
+    "filename": "bad_3106_0",
+    "path": "CWE-787/c/bad_3106_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3106",
+    "status": "good",
+    "filename": "good_3106_0",
+    "path": "CWE-787/c/good_3106_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4265",
+    "status": "bad",
+    "filename": "bad_4265_0",
+    "path": "CWE-787/c/bad_4265_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4265",
+    "status": "good",
+    "filename": "good_4265_0",
+    "path": "CWE-787/c/good_4265_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4217",
+    "status": "bad",
+    "filename": "bad_4217_0",
+    "path": "CWE-787/c/bad_4217_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4217",
+    "status": "good",
+    "filename": "good_4217_0",
+    "path": "CWE-787/c/good_4217_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4485",
+    "status": "bad",
+    "filename": "bad_4485_0",
+    "path": "CWE-787/c/bad_4485_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4485",
+    "status": "good",
+    "filename": "good_4485_0",
+    "path": "CWE-787/c/good_4485_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "1619",
+    "status": "bad",
+    "filename": "bad_1619_0",
+    "path": "CWE-787/c/bad_1619_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "1619",
+    "status": "good",
+    "filename": "good_1619_0",
+    "path": "CWE-787/c/good_1619_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3298",
+    "status": "bad",
+    "filename": "bad_3298_0",
+    "path": "CWE-787/c/bad_3298_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3298",
+    "status": "good",
+    "filename": "good_3298_0",
+    "path": "CWE-787/c/good_3298_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "2759",
+    "status": "bad",
+    "filename": "bad_2759_0",
+    "path": "CWE-787/c/bad_2759_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "2759",
+    "status": "good",
+    "filename": "good_2759_0",
+    "path": "CWE-787/c/good_2759_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4464",
+    "status": "bad",
+    "filename": "bad_4464_0",
+    "path": "CWE-787/c/bad_4464_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4464",
+    "status": "good",
+    "filename": "good_4464_0",
+    "path": "CWE-787/c/good_4464_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4318",
+    "status": "bad",
+    "filename": "bad_4318_0",
+    "path": "CWE-787/c/bad_4318_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4318",
+    "status": "good",
+    "filename": "good_4318_0",
+    "path": "CWE-787/c/good_4318_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4401",
+    "status": "bad",
+    "filename": "bad_4401_0",
+    "path": "CWE-787/c/bad_4401_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4401",
+    "status": "good",
+    "filename": "good_4401_0",
+    "path": "CWE-787/c/good_4401_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4009",
+    "status": "bad",
+    "filename": "bad_4009_0",
+    "path": "CWE-787/c/bad_4009_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4009",
+    "status": "good",
+    "filename": "good_4009_0",
+    "path": "CWE-787/c/good_4009_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4486",
+    "status": "bad",
+    "filename": "bad_4486_0",
+    "path": "CWE-787/c/bad_4486_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4486",
+    "status": "good",
+    "filename": "good_4486_0",
+    "path": "CWE-787/c/good_4486_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "524",
+    "status": "bad",
+    "filename": "bad_524_0",
+    "path": "CWE-787/c/bad_524_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "524",
+    "status": "good",
+    "filename": "good_524_0",
+    "path": "CWE-787/c/good_524_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "522",
+    "status": "bad",
+    "filename": "bad_522_0",
+    "path": "CWE-787/c/bad_522_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "522",
+    "status": "good",
+    "filename": "good_522_0",
+    "path": "CWE-787/c/good_522_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "1881",
+    "status": "bad",
+    "filename": "bad_1881_0",
+    "path": "CWE-787/c/bad_1881_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "1881",
+    "status": "good",
+    "filename": "good_1881_0",
+    "path": "CWE-787/c/good_1881_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3301",
+    "status": "bad",
+    "filename": "bad_3301_0",
+    "path": "CWE-787/c/bad_3301_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3301",
+    "status": "good",
+    "filename": "good_3301_0",
+    "path": "CWE-787/c/good_3301_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4483",
+    "status": "bad",
+    "filename": "bad_4483_0",
+    "path": "CWE-787/c/bad_4483_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4483",
+    "status": "good",
+    "filename": "good_4483_0",
+    "path": "CWE-787/c/good_4483_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "523",
+    "status": "bad",
+    "filename": "bad_523_0",
+    "path": "CWE-787/c/bad_523_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "523",
+    "status": "good",
+    "filename": "good_523_0",
+    "path": "CWE-787/c/good_523_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "520",
+    "status": "bad",
+    "filename": "bad_520_0",
+    "path": "CWE-787/c/bad_520_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "520",
+    "status": "good",
+    "filename": "good_520_0",
+    "path": "CWE-787/c/good_520_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3377",
+    "status": "bad",
+    "filename": "bad_3377_0",
+    "path": "CWE-787/c/bad_3377_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3377",
+    "status": "good",
+    "filename": "good_3377_0",
+    "path": "CWE-787/c/good_3377_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3108",
+    "status": "bad",
+    "filename": "bad_3108_0",
+    "path": "CWE-787/c/bad_3108_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3108",
+    "status": "good",
+    "filename": "good_3108_0",
+    "path": "CWE-787/c/good_3108_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4491",
+    "status": "bad",
+    "filename": "bad_4491_0",
+    "path": "CWE-787/c/bad_4491_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4491",
+    "status": "good",
+    "filename": "good_4491_0",
+    "path": "CWE-787/c/good_4491_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3984",
+    "status": "bad",
+    "filename": "bad_3984_0",
+    "path": "CWE-787/c/bad_3984_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3984",
+    "status": "good",
+    "filename": "good_3984_0",
+    "path": "CWE-787/c/good_3984_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5273",
+    "status": "bad",
+    "filename": "bad_5273_0",
+    "path": "CWE-787/c/bad_5273_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5273",
+    "status": "good",
+    "filename": "good_5273_0",
+    "path": "CWE-787/c/good_5273_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "2311",
+    "status": "bad",
+    "filename": "bad_2311_0",
+    "path": "CWE-787/c/bad_2311_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "2311",
+    "status": "good",
+    "filename": "good_2311_0",
+    "path": "CWE-787/c/good_2311_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4484",
+    "status": "bad",
+    "filename": "bad_4484_0",
+    "path": "CWE-787/c/bad_4484_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4484",
+    "status": "good",
+    "filename": "good_4484_0",
+    "path": "CWE-787/c/good_4484_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3170",
+    "status": "bad",
+    "filename": "bad_3170_0",
+    "path": "CWE-787/c/bad_3170_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3170",
+    "status": "good",
+    "filename": "good_3170_0",
+    "path": "CWE-787/c/good_3170_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4260",
+    "status": "bad",
+    "filename": "bad_4260_0",
+    "path": "CWE-787/c/bad_4260_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4260",
+    "status": "good",
+    "filename": "good_4260_0",
+    "path": "CWE-787/c/good_4260_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3297",
+    "status": "bad",
+    "filename": "bad_3297_0",
+    "path": "CWE-787/c/bad_3297_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3297",
+    "status": "good",
+    "filename": "good_3297_0",
+    "path": "CWE-787/c/good_3297_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "363",
+    "status": "bad",
+    "filename": "bad_363_0",
+    "path": "CWE-787/c/bad_363_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "363",
+    "status": "good",
+    "filename": "good_363_0",
+    "path": "CWE-787/c/good_363_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3105",
+    "status": "bad",
+    "filename": "bad_3105_0",
+    "path": "CWE-787/c/bad_3105_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3105",
+    "status": "good",
+    "filename": "good_3105_0",
+    "path": "CWE-787/c/good_3105_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4410",
+    "status": "bad",
+    "filename": "bad_4410_0",
+    "path": "CWE-787/c/bad_4410_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4410",
+    "status": "good",
+    "filename": "good_4410_0",
+    "path": "CWE-787/c/good_4410_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3992",
+    "status": "bad",
+    "filename": "bad_3992_0",
+    "path": "CWE-787/c/bad_3992_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3992",
+    "status": "good",
+    "filename": "good_3992_0",
+    "path": "CWE-787/c/good_3992_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "572",
+    "status": "bad",
+    "filename": "bad_572_0",
+    "path": "CWE-787/c/bad_572_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "572",
+    "status": "good",
+    "filename": "good_572_0",
+    "path": "CWE-787/c/good_572_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4005",
+    "status": "bad",
+    "filename": "bad_4005_0",
+    "path": "CWE-787/c/bad_4005_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4005",
+    "status": "good",
+    "filename": "good_4005_0",
+    "path": "CWE-787/c/good_4005_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3991",
+    "status": "bad",
+    "filename": "bad_3991_0",
+    "path": "CWE-787/c/bad_3991_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "3991",
+    "status": "good",
+    "filename": "good_3991_0",
+    "path": "CWE-787/c/good_3991_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "2312",
+    "status": "bad",
+    "filename": "bad_2312_0",
+    "path": "CWE-787/c/bad_2312_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "2312",
+    "status": "good",
+    "filename": "good_2312_0",
+    "path": "CWE-787/c/good_2312_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5305",
+    "status": "bad",
+    "filename": "bad_5305_0",
+    "path": "CWE-787/c/bad_5305_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5305",
+    "status": "good",
+    "filename": "good_5305_0",
+    "path": "CWE-787/c/good_5305_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "106",
+    "status": "bad",
+    "filename": "bad_106_0",
+    "path": "CWE-787/c/bad_106_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "106",
+    "status": "good",
+    "filename": "good_106_0",
+    "path": "CWE-787/c/good_106_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "521",
+    "status": "bad",
+    "filename": "bad_521_0",
+    "path": "CWE-787/c/bad_521_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "521",
+    "status": "good",
+    "filename": "good_521_0",
+    "path": "CWE-787/c/good_521_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4028",
+    "status": "bad",
+    "filename": "bad_4028_0",
+    "path": "CWE-787/c/bad_4028_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4028",
+    "status": "good",
+    "filename": "good_4028_0",
+    "path": "CWE-787/c/good_4028_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4234",
+    "status": "bad",
+    "filename": "bad_4234_0",
+    "path": "CWE-787/c/bad_4234_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "4234",
+    "status": "good",
+    "filename": "good_4234_0",
+    "path": "CWE-787/c/good_4234_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5272",
+    "status": "bad",
+    "filename": "bad_5272_0",
+    "path": "CWE-787/c/bad_5272_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5272",
+    "status": "good",
+    "filename": "good_5272_0",
+    "path": "CWE-787/c/good_5272_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5304",
+    "status": "bad",
+    "filename": "bad_5304_0",
+    "path": "CWE-787/c/bad_5304_0"
+  },
+  {
+    "cwe": "CWE-787",
+    "language": "c",
+    "commit_id": "5304",
+    "status": "good",
+    "filename": "good_5304_0",
+    "path": "CWE-787/c/good_5304_0"
+  }
+]
