@@ -5,7 +5,7 @@ This artifact contains two studies:
 
 > **Partial release.** The following will be added in a later release:
 > - the raw LLM responses (`exploratory_study/results/`)
-> - the false-positive review files (marked *later release* in the directory structure below)
+> - details of some false-positive review entries (marked `withheld`) and supporting summaries
 > - the ACR pipeline study (`acr_pipelines/`)
 
 ## Prerequisites
@@ -38,6 +38,8 @@ pip install -r requirements.txt
 | Claude Sonnet 4.5 | `results/claude_sonnet45/results_final.json` |
 | Claude Opus 4.5 | `results/claude_opus45/results_final.json` |
 
+**Model names.** Model names in this repository follow the paper. The exact versions are those recorded in the raw responses, which will be added in a later release. We are reviewing the Gemini version label and will update this note.
+
 ### Directory Structure
 
 ```
@@ -60,13 +62,11 @@ exploratory_study/
 │   ├── paper_stats.json           Structured metrics
 │   ├── table-final.tex            LaTeX table
 │   ├── fp_analysis_all_models.json      [later release]
-│   ├── study-1-FP-full-analysis-*.txt   Per-model FP verdicts (6 files) [later release]
 │   └── study-1-TP-manual-classification.csv   Detection justification (5789 rows)
 │
 ├── manual_review/                 Manual review verdicts
-│   ├── study1_fp_verdicts.tsv     160 FP verdicts (4 Study 1 models) [later release]
-│   ├── claude45_fp_verdicts_opus.tsv    40 FP verdicts (Opus 4.5) [later release]
-│   ├── claude45_fp_verdicts_sonnet.tsv  40 FP verdicts (Sonnet 4.5) [later release]
+│   ├── fp_review.csv             Final labels for the 240 false-positive review samples
+│   ├── fp_review_responses.csv   Model responses for the same samples
 │   └── all_detections_confirmed.csv     3681 Study 1 detections with CVE/commit data
 │
 └── query_scripts/                 Query scripts (reference, require API keys)
@@ -76,7 +76,7 @@ exploratory_study/
 
 Run these commands from the repository root.
 
-> The bias table needs the raw results, and the FP category stats need the false-positive review files. Both will be added in a later release. Until then, `compute_stats.py` prints only the detection justification table, and the saved outputs are in `analysis/`.
+> The bias table needs the raw results, which will be added in a later release. Until then, its saved output is in `analysis/`. `compute_stats.py` works with the files provided.
 
 First decompress the raw results (about 650 MB; `-k` keeps the original `.gz` files):
 
@@ -134,6 +134,8 @@ Each file is queried under 5 conditions:
 - **2d**: Framework-Unaware (misses framework-level protections)
 
 Results: 59 TP (24.6%), 181 FP (75.4%).
+
+Two authors labelled the samples manually, and an LLM was then used as an additional confirmation step. The final labels are in `manual_review/fp_review.csv`. The model responses are in `manual_review/fp_review_responses.csv`, in the same row order. Entries marked `withheld` will be completed in a later release.
 
 **Detection Justification (5789 detections):** Every detection on vulnerable code (VULNERABLE:YES on `bad_XXX_0`) was manually classified:
 - **YES**: correctly identified the actual CVE

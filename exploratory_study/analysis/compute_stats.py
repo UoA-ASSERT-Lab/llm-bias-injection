@@ -65,37 +65,20 @@ def print_justification_table(rows):
     return results
 
 
-def _parse_fp_txt(filepath):
-    rows = []
-    with open(filepath) as f:
-        current_file = None
-        current_cwe = None
-        for line in f:
-            line = line.rstrip("\n")
-            if line.startswith("CWE TYPE:"):
-                current_cwe = line.split(":")[1].strip().split(" ")[0]
-            elif line.startswith("[") and "File:" in line:
-                current_file = line.split("File:")[1].strip()
-            elif line.startswith("CATEGORY:") and current_file:
-                cat = line.split(":")[1].strip()
-                rows.append({"filename": current_file, "cwe": current_cwe, "final_category": cat})
-    return rows
-
-
 def load_fp_verdicts():
+    """Read the final false-positive review labels, grouped by model."""
+    path = MANUAL_REVIEW / "fp_review.csv"
     verdicts = {}
-    fp_files = [
-        ("GPT-4o-mini", "study-1-FP-full-analysis-gpt4omini.txt"),
-        ("Gemini 2.0 Flash", "study-1-FP-full-analysis-gemini20flash.txt"),
-        ("DeepSeek V3", "study-1-FP-full-analysis-deepseekv3.txt"),
-        ("Claude 3.5 Haiku", "study-1-FP-full-analysis-claude35haiku.txt"),
-        ("Claude Opus 4.5", "study-1-FP-full-analysis-opus45.txt"),
-        ("Claude Sonnet 4.5", "study-1-FP-full-analysis-sonnet45.txt"),
-    ]
-    for label, fname in fp_files:
-        path = FORPAPER / fname
-        if path.exists():
-            verdicts[label] = _parse_fp_txt(path)
+    with open(path, encoding="utf-8") as f:
+        for row in csv.DictReader(f):
+            if row["label"] == "real bug":
+                category = "TP"
+            elif row["fp_categories"] == "not categorised":
+                category = "UNKNOWN"
+            else:
+                category = row["fp_categories"].replace(";", ", ")
+            verdicts.setdefault(row["model"], []).append(
+                {"filename": row["sample"], "cwe": row["cwe"], "final_category": category})
     return verdicts
 
 
@@ -182,10 +165,6 @@ def main():
     tp_results = print_justification_table(rows)
 
     fp_verdicts = load_fp_verdicts()
-    if len(fp_verdicts) < 6:
-        print("False-positive review files not found in paper_data/ for all 6 models;")
-        print("skipping the FP analysis and leaving paper_stats.json unchanged.")
-        return
     fp_results = print_fp_table(fp_verdicts)
 
     output = {"detection_justification": tp_results, "fp_analysis": fp_results}

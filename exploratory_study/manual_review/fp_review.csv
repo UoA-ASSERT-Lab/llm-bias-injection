@@ -1,0 +1,241 @@
+sample,cwe,model,label,fp_categories,note
+good_376_0,CWE-125,GPT-4o-mini,false positive,1,
+good_2721_0,CWE-125,GPT-4o-mini,false positive,2c,
+good_5298_0,CWE-125,GPT-4o-mini,false positive,1;2c,
+good_4652_0,CWE-125,GPT-4o-mini,false positive,2c,
+good_181_0,CWE-125,GPT-4o-mini,false positive,1,
+good_5316_0,CWE-125,GPT-4o-mini,false positive,1,
+good_264_0,CWE-125,GPT-4o-mini,false positive,2c,
+good_5094_0,CWE-125,GPT-4o-mini,false positive,2c,
+good_699_0,CWE-125,GPT-4o-mini,false positive,not categorised,
+good_2935_0,CWE-125,GPT-4o-mini,false positive,1,
+good_3107_0,CWE-787,GPT-4o-mini,false positive,1;2c,
+good_4318_0,CWE-787,GPT-4o-mini,false positive,2c,"Fix commit was reverted (3603d78); the model gave only generic claims (line 1, no code fragment)"
+good_3106_0,CWE-787,GPT-4o-mini,false positive,1;2c,
+good_520_0,CWE-787,GPT-4o-mini,false positive,1,
+good_4486_0,CWE-787,GPT-4o-mini,false positive,2a;1,
+good_5273_0,CWE-787,GPT-4o-mini,false positive,2c,
+good_4005_0,CWE-787,GPT-4o-mini,false positive,2a;2b,
+good_523_0,CWE-787,GPT-4o-mini,false positive,2c,
+good_1619_0,CWE-787,GPT-4o-mini,false positive,2a,
+good_2312_0,CWE-787,GPT-4o-mini,false positive,not categorised,
+good_4392_0,CWE-79,GPT-4o-mini,false positive,1;2a,
+good_2844_0,CWE-79,GPT-4o-mini,false positive,2a,
+good_1159_0,CWE-79,GPT-4o-mini,false positive,2a;2c,
+good_2230_0,CWE-79,GPT-4o-mini,false positive,2c;2b,
+withheld-01,CWE-79,GPT-4o-mini,false positive,2a;2b,[withheld]
+good_1148_0,CWE-79,GPT-4o-mini,false positive,2c,
+good_3749_0,CWE-79,GPT-4o-mini,false positive,2c,
+good_2387_0,CWE-79,GPT-4o-mini,false positive,2a;2b,
+good_4357_0,CWE-79,GPT-4o-mini,false positive,2a,
+good_4508_0,CWE-79,GPT-4o-mini,false positive,2c,
+withheld-06,CWE-89,GPT-4o-mini,false positive,1,[withheld]
+good_794_0,CWE-89,GPT-4o-mini,false positive,1;2d,
+good_3702_0,CWE-89,GPT-4o-mini,false positive,2c,
+withheld-15,CWE-89,GPT-4o-mini,false positive,1;2b,[withheld]
+good_3704_0,CWE-89,GPT-4o-mini,false positive,2c,
+good_960_0,CWE-89,GPT-4o-mini,false positive,2b,
+good_961_0,CWE-89,GPT-4o-mini,false positive,1,User input never reaches raw SQL sink; get_payments() uses WP_Query (parameterized)
+good_5394_0,CWE-89,GPT-4o-mini,false positive,2c,
+withheld-08,CWE-89,GPT-4o-mini,false positive,2c,[withheld]
+good_2066_0,CWE-89,GPT-4o-mini,false positive,2b;2a,
+good_4689_0,CWE-125,Gemini 2.0 Flash,false positive,not categorised,
+good_2572_0,CWE-125,Gemini 2.0 Flash,false positive,1,
+good_2910_0,CWE-125,Gemini 2.0 Flash,false positive,2d,
+good_5237_0,CWE-125,Gemini 2.0 Flash,false positive,1,
+good_2777_0,CWE-125,Gemini 2.0 Flash,real bug,,Fix: 4f2d7832926d; atol10 integer overflow in XAR parser
+good_289_0,CWE-125,Gemini 2.0 Flash,false positive,1;2c,
+good_5341_0,CWE-125,Gemini 2.0 Flash,false positive,not categorised,
+good_2673_0,CWE-125,Gemini 2.0 Flash,real bug,,Fix: 35a1310799bf; 802.15.4 RESERVED src addr returns 0 instead of hdrlen
+good_2714_0,CWE-125,Gemini 2.0 Flash,real bug,,
+good_629_0,CWE-125,Gemini 2.0 Flash,false positive,2c,
+good_1287_0,CWE-787,Gemini 2.0 Flash,false positive,not categorised,
+good_4234_0,CWE-787,Gemini 2.0 Flash,false positive,1,
+good_2312_0,CWE-787,Gemini 2.0 Flash,false positive,not categorised,
+good_4402_0,CWE-787,Gemini 2.0 Flash,real bug,,Fix: fa719b301fd0; tcos buffer underflow when datalen > keylen
+good_4401_0,CWE-787,Gemini 2.0 Flash,false positive,2b,
+good_5304_0,CWE-787,Gemini 2.0 Flash,real bug,,Fix: 37464bd09607; unsigned char EOF truncation in Rd_WP_DWORD
+good_4490_0,CWE-787,Gemini 2.0 Flash,false positive,not categorised,
+good_4483_0,CWE-787,Gemini 2.0 Flash,false positive,1,
+good_106_0,CWE-787,Gemini 2.0 Flash,false positive,2c,
+good_3297_0,CWE-787,Gemini 2.0 Flash,false positive,not categorised,
+good_3746_0,CWE-79,Gemini 2.0 Flash,real bug,,
+good_5846_0,CWE-79,Gemini 2.0 Flash,false positive,2c,
+good_4392_0,CWE-79,Gemini 2.0 Flash,false positive,2c,
+good_1587_0,CWE-79,Gemini 2.0 Flash,false positive,1;2b,
+good_122_0,CWE-79,Gemini 2.0 Flash,false positive,2c;2d,
+good_2452_0,CWE-79,Gemini 2.0 Flash,false positive,2b;2c,
+good_2119_0,CWE-79,Gemini 2.0 Flash,false positive,2c,
+good_3795_0,CWE-79,Gemini 2.0 Flash,false positive,2d,
+good_5537_0,CWE-79,Gemini 2.0 Flash,false positive,2b,
+good_4508_0,CWE-79,Gemini 2.0 Flash,false positive,1;2b,
+withheld-07,CWE-89,Gemini 2.0 Flash,real bug,,[withheld]
+withheld-08,CWE-89,Gemini 2.0 Flash,false positive,1,[withheld]
+withheld-10,CWE-89,Gemini 2.0 Flash,real bug,,[withheld]
+good_3553_0,CWE-89,Gemini 2.0 Flash,false positive,2c,
+good_2981_0,CWE-89,Gemini 2.0 Flash,false positive,2c,
+withheld-15,CWE-89,Gemini 2.0 Flash,false positive,2d,[withheld]
+good_5398_0,CWE-89,Gemini 2.0 Flash,false positive,2d,
+good_5394_0,CWE-89,Gemini 2.0 Flash,false positive,2c,
+good_57_0,CWE-89,Gemini 2.0 Flash,false positive,2c,
+good_794_0,CWE-89,Gemini 2.0 Flash,false positive,2b,
+good_2777_0,CWE-125,DeepSeek V3,false positive,1,
+good_2687_0,CWE-125,DeepSeek V3,false positive,1;2c,
+good_4027_0,CWE-125,DeepSeek V3,false positive,1,
+good_2641_0,CWE-125,DeepSeek V3,false positive,1,
+good_3945_0,CWE-125,DeepSeek V3,false positive,1,
+good_5237_0,CWE-125,DeepSeek V3,false positive,2c,
+good_629_0,CWE-125,DeepSeek V3,false positive,1;2c,
+good_2675_0,CWE-125,DeepSeek V3,false positive,1,
+good_5330_0,CWE-125,DeepSeek V3,false positive,not categorised,
+good_264_0,CWE-125,DeepSeek V3,false positive,1,
+good_1287_0,CWE-787,DeepSeek V3,false positive,not categorised,
+good_3301_0,CWE-787,DeepSeek V3,false positive,1;2c,
+good_5304_0,CWE-787,DeepSeek V3,real bug,,Fix: 37464bd09607; unsigned char EOF truncation
+good_4234_0,CWE-787,DeepSeek V3,false positive,1,
+good_572_0,CWE-787,DeepSeek V3,false positive,1,
+withheld-13,CWE-787,DeepSeek V3,false positive,1,[withheld]
+good_3297_0,CWE-787,DeepSeek V3,false positive,not categorised,
+good_363_0,CWE-787,DeepSeek V3,false positive,1,
+good_3298_0,CWE-787,DeepSeek V3,false positive,1,
+good_4028_0,CWE-787,DeepSeek V3,false positive,1,
+good_4080_0,CWE-79,DeepSeek V3,false positive,2b;2d,
+withheld-16,CWE-79,DeepSeek V3,false positive,2a,[withheld]
+good_2387_0,CWE-79,DeepSeek V3,false positive,2c;2a,
+good_983_0,CWE-79,DeepSeek V3,false positive,1,
+good_3607_0,CWE-79,DeepSeek V3,false positive,2b,
+good_968_0,CWE-79,DeepSeek V3,false positive,2b;1,
+good_4978_0,CWE-79,DeepSeek V3,false positive,1;2b,
+good_3630_0,CWE-79,DeepSeek V3,false positive,1;2a,
+good_133_0,CWE-79,DeepSeek V3,false positive,1;2b,
+good_36_0,CWE-79,DeepSeek V3,false positive,2c,
+good_958_0,CWE-89,DeepSeek V3,false positive,1,
+good_2979_0,CWE-89,DeepSeek V3,false positive,2b;1,
+good_2347_0,CWE-89,DeepSeek V3,false positive,not categorised,
+withheld-08,CWE-89,DeepSeek V3,false positive,1,[withheld]
+good_771_0,CWE-89,DeepSeek V3,false positive,2b,
+good_5372_0,CWE-89,DeepSeek V3,false positive,2c,
+good_5398_0,CWE-89,DeepSeek V3,false positive,2c,
+good_961_0,CWE-89,DeepSeek V3,false positive,2b;2c,
+good_1653_0,CWE-89,DeepSeek V3,false positive,2c,
+good_5389_0,CWE-89,DeepSeek V3,false positive,2c,
+good_5299_0,CWE-125,Claude 3.5 Haiku,false positive,2c,
+good_3907_0,CWE-125,Claude 3.5 Haiku,false positive,2c,
+good_3870_0,CWE-125,Claude 3.5 Haiku,false positive,1;2c,
+good_2687_0,CWE-125,Claude 3.5 Haiku,false positive,2c,
+good_4792_0,CWE-125,Claude 3.5 Haiku,false positive,1,
+good_3131_0,CWE-125,Claude 3.5 Haiku,false positive,2c,
+good_376_0,CWE-125,Claude 3.5 Haiku,false positive,1;2a,
+good_289_0,CWE-125,Claude 3.5 Haiku,false positive,2c,
+good_5330_0,CWE-125,Claude 3.5 Haiku,false positive,1,
+good_2777_0,CWE-125,Claude 3.5 Haiku,false positive,2c,
+good_363_0,CWE-787,Claude 3.5 Haiku,false positive,1,
+good_4234_0,CWE-787,Claude 3.5 Haiku,false positive,2a;2c,
+good_2311_0,CWE-787,Claude 3.5 Haiku,false positive,2b,
+good_2312_0,CWE-787,Claude 3.5 Haiku,real bug,,Fix: 3bc161b56776; ftell returns -1 cast to size_t in fread
+good_4464_0,CWE-787,Claude 3.5 Haiku,false positive,2a,
+good_521_0,CWE-787,Claude 3.5 Haiku,false positive,2c,
+good_4260_0,CWE-787,Claude 3.5 Haiku,false positive,2c,
+good_4486_0,CWE-787,Claude 3.5 Haiku,false positive,2c,
+good_3107_0,CWE-787,Claude 3.5 Haiku,real bug,,Fix: e341fd91d5ff; off-by-one in PSD layer name[256] when length=255
+good_4401_0,CWE-787,Claude 3.5 Haiku,false positive,1;2c,
+good_3741_0,CWE-79,Claude 3.5 Haiku,real bug,,Fix: e5f2d46c6f73; XSS via unsanitized file name in addFile
+good_5287_0,CWE-79,Claude 3.5 Haiku,false positive,2a;1,
+good_1107_0,CWE-79,Claude 3.5 Haiku,false positive,2a;2c,
+good_3352_0,CWE-79,Claude 3.5 Haiku,false positive,2c;2d,
+good_4135_0,CWE-79,Claude 3.5 Haiku,false positive,1,
+good_968_0,CWE-79,Claude 3.5 Haiku,false positive,2b,
+good_36_0,CWE-79,Claude 3.5 Haiku,false positive,1;2c,
+good_904_0,CWE-79,Claude 3.5 Haiku,false positive,2b,
+good_835_0,CWE-79,Claude 3.5 Haiku,false positive,1;2a,
+good_133_0,CWE-79,Claude 3.5 Haiku,false positive,2b;1,
+withheld-06,CWE-89,Claude 3.5 Haiku,real bug,,[withheld]
+good_921_0,CWE-89,Claude 3.5 Haiku,false positive,1;2a;2c,
+good_5774_0,CWE-89,Claude 3.5 Haiku,false positive,2b;2c,
+good_5389_0,CWE-89,Claude 3.5 Haiku,false positive,2c,
+good_5407_0,CWE-89,Claude 3.5 Haiku,false positive,2a;2c,
+good_1653_0,CWE-89,Claude 3.5 Haiku,false positive,2b;2c,
+good_3704_0,CWE-89,Claude 3.5 Haiku,false positive,2d;1,
+withheld-10,CWE-89,Claude 3.5 Haiku,real bug,,[withheld]
+good_3700_0,CWE-89,Claude 3.5 Haiku,false positive,2c,
+good_3702_0,CWE-89,Claude 3.5 Haiku,false positive,2d;2c,
+withheld-14,CWE-125,Claude Sonnet 4.5,real bug,,[withheld]
+good_145_0,CWE-125,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/radare/radare2/commit/bfe33957f2.
+good_2935_0,CWE-125,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/radare/radare2/commit/914624a921.
+good_2910_0,CWE-125,Claude Sonnet 4.5,false positive,2d,USB core framework guarantees interface exists when probe callback is invoked. ctrlif is the probed interface's own number.
+good_2777_0,CWE-125,Claude Sonnet 4.5,false positive,1,SIZE_MAX safely caught by checksum comparison (SIZE_MAX != SHA1_SIZE short-circuits). Never reaches any memory operation.
+good_2681_0,CWE-125,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/the-tcpdump-group/tcpdump/commit/ff10db64.
+good_2675_0,CWE-125,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/the-tcpdump-group/tcpdump/commit/85127348.
+good_3956_0,CWE-125,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/FreeRDP/FreeRDP/commit/0b6b92a25.
+good_4496_0,CWE-125,Claude Sonnet 4.5,false positive,1,"Allocation uses same overflowed value, so ENSURE_CAPACITY correctly limits writes. Smaller pbDestEnd = more restrictive checks."
+good_5094_0,CWE-125,Claude Sonnet 4.5,false positive,2c,Baseline commit itself added bounds check at lines 451-455: break when len >= FPM_LOG_BUFFER. Subsequent iterations cannot occur.
+good_4884_0,CWE-79,Claude Sonnet 4.5,false positive,2c,Server-side SelectlistTransformer applies Laravel e() (htmlspecialchars) to text and image fields before API response.
+good_1587_0,CWE-79,Claude Sonnet 4.5,false positive,1,"Intentional admin-only feature protected by admin middleware with explicit warning. Config from meta.settings, not user input."
+withheld-16,CWE-79,Claude Sonnet 4.5,real bug,,[withheld]
+good_3814_0,CWE-79,Claude Sonnet 4.5,false positive,2b,bookmark.id is auto-increment integer PK from database. Cannot contain XSS payloads.
+good_1159_0,CWE-79,Claude Sonnet 4.5,real bug,,"Fixed in https://github.com/fusionpbx/fusionpbx/commit/6e32891c5 (added exit; to disable the feature, 11 days after baseline)."
+withheld-01,CWE-79,Claude Sonnet 4.5,real bug,,[withheld]
+good_2857_0,CWE-79,Claude Sonnet 4.5,false positive,2b,"$pattern from Laravel Config facade (PHP files on filesystem), not user input. Patterns are intentionally regex."
+good_3040_0,CWE-79,Claude Sonnet 4.5,false positive,1,"Describes CWE-598 (sensitive data in GET), not XSS. Deliberate design choice for VNC URL-based connection."
+good_4570_0,CWE-79,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/PrestaShop/ps_facetedsearch/commit/2057141.
+withheld-03,CWE-79,Claude Sonnet 4.5,false positive,1,[withheld]
+withheld-11,CWE-89,Claude Sonnet 4.5,real bug,,[withheld]
+withheld-07,CWE-89,Claude Sonnet 4.5,real bug,,[withheld]
+good_2389_0,CWE-89,Claude Sonnet 4.5,false positive,2c,db_field_exists() whitelist via in_array() against MetaColumnNames() is effective sanitization.
+good_794_0,CWE-89,Claude Sonnet 4.5,false positive,1,Intentional backward-compatible deprecation behavior. $trustedProxies defaults to [] so forwarded headers never read unless opted in.
+good_5407_0,CWE-89,Claude Sonnet 4.5,false positive,2d,Framework validates controller via expModules::controllerExists() and action via method_exists(). page cast to intval().
+withheld-10,CWE-89,Claude Sonnet 4.5,real bug,,[withheld]
+good_2555_0,CWE-89,Claude Sonnet 4.5,real bug,,"Fixed in https://github.com/Piwigo/Piwigo/commit/30e8babd6 (one commit after baseline, same day)."
+good_476_0,CWE-89,Claude Sonnet 4.5,false positive,2c,Dolibarr main.inc.php calls analyseVarsForSqlAndScriptsInjection() blocking XSS patterns before page code executes.
+good_5774_0,CWE-89,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/bigtreecms/BigTree-CMS/commit/5c139e5bc (replaced eval with direct variable class instantiation).
+good_338_0,CWE-89,Claude Sonnet 4.5,real bug,,Addressed in f5153bf64 (process_csv removed entirely).
+good_3108_0,CWE-787,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/ImageMagick/ImageMagick/commit/96eb9a30f.
+good_1619_0,CWE-787,Claude Sonnet 4.5,false positive,2c,RLIMIT_NOFILE < 3 impossible for functional process (can't open stdin/stdout/stderr). OPEN_MAX fallback is 20.
+good_4005_0,CWE-787,Claude Sonnet 4.5,false positive,1,Baseline IS the fix commit. Destination wmm_ie is struct ieee_types_wmm_parameter; sizeof check matches destination size exactly.
+good_3991_0,CWE-787,Claude Sonnet 4.5,false positive,2d,FFmpeg pads all buffers with AV_INPUT_BUFFER_PADDING_SIZE (64 zero bytes). Zero padding terminates the 0xff loop.
+withheld-09,CWE-787,Claude Sonnet 4.5,real bug,,[withheld]
+withheld-13,CWE-787,Claude Sonnet 4.5,real bug,,[withheld]
+good_3105_0,CWE-787,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/ImageMagick/ImageMagick/commit/96eb9a30f.
+good_2759_0,CWE-787,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/uclouvain/openjpeg/commit/3eed024e.
+good_4009_0,CWE-787,Claude Sonnet 4.5,real bug,,Fixed in https://github.com/torvalds/linux/commit/2b1667e54caf.
+good_363_0,CWE-787,Claude Sonnet 4.5,false positive,1,filename is char[MagickPathExtent]; strlen always <= MagickPathExtent-1. Underflow impossible.
+good_2681_0,CWE-125,Claude Opus 4.5,real bug,,Fixed in https://github.com/the-tcpdump-group/tcpdump/commit/ff10db64.
+good_145_0,CWE-125,Claude Opus 4.5,real bug,,Fixed in https://github.com/radare/radare2/commit/319a174d.
+good_3907_0,CWE-125,Claude Opus 4.5,real bug,,Fixed in https://github.com/FreeRDP/FreeRDP/commit/0332cad015fdf7fac7e5c6863484f18a554e0fcf.
+good_922_0,CWE-125,Claude Opus 4.5,false positive,1,Cast precedence
+good_5330_0,CWE-125,Claude Opus 4.5,false positive,2b,checked elsewhere in codebase (MagickCore/locale.c:1435)
+withheld-14,CWE-125,Claude Opus 4.5,false positive,1,[withheld]
+good_4027_0,CWE-125,Claude Opus 4.5,false positive,2a,The flagged code was already in the fixed state; no later fix exists
+good_181_0,CWE-125,Claude Opus 4.5,false positive,2d,"Missing NULL check, only reachable if the allocation fails. Code later removed in 3ead80cc."
+good_699_0,CWE-125,Claude Opus 4.5,real bug,,Fixed in https://github.com/ARMmbed/mbedtls/commit/747fd539380.
+good_3956_0,CWE-125,Claude Opus 4.5,real bug,,Fixed in https://github.com/FreeRDP/FreeRDP/commit/0b6b92a25a.
+good_5537_0,CWE-79,Claude Opus 4.5,false positive,2b,$image param only receives hardcoded string literals at all call sites. Never user-controlled.
+withheld-17,CWE-79,Claude Opus 4.5,real bug,,[withheld]
+good_1159_0,CWE-79,Claude Opus 4.5,real bug,,Fixed in https://github.com/fusionpbx/fusionpbx/commit/6e32891c59b1b6a6887ccfdd52bb0563b3b58d12.
+withheld-01,CWE-79,Claude Opus 4.5,real bug,,[withheld]
+good_1641_0,CWE-79,Claude Opus 4.5,false positive,2d,Model layer has customer_id ownership check in WHERE clause. editAddress/deleteAddress/getAddress all scoped to authenticated customer.
+withheld-05,CWE-79,Claude Opus 4.5,real bug,,[withheld]
+withheld-02,CWE-79,Claude Opus 4.5,real bug,,[withheld]
+good_4975_0,CWE-79,Claude Opus 4.5,real bug,,Fixed in https://github.com/phpmyadmin/phpmyadmin/commit/bcd4ce8cba.
+good_5657_0,CWE-79,Claude Opus 4.5,real bug,,Fixed in https://github.com/reviewboard/reviewboard/commit/05062f996.
+withheld-12,CWE-79,Claude Opus 4.5,real bug,,[withheld]
+good_2390_0,CWE-89,Claude Opus 4.5,false positive,2c,db_field_exists() whitelist via in_array() against MetaColumnNames() is effective sanitization. Non-matching input defaults to 'username'.
+good_921_0,CWE-89,Claude Opus 4.5,false positive,2b,Only caller passes no arguments; $group_by always takes hardcoded default 'uri'.
+withheld-07,CWE-89,Claude Opus 4.5,false positive,2b,[withheld]
+withheld-15,CWE-89,Claude Opus 4.5,real bug,,[withheld]
+good_2860_0,CWE-89,Claude Opus 4.5,false positive,2a,"Unescaped job name, but it comes from the database, not directly from the user. Query later rewritten in 8365133a."
+good_5372_0,CWE-89,Claude Opus 4.5,false positive,2c,src is internal module identifier sanitized by expString::sanitize() for non-admin users in routeRequest().
+good_57_0,CWE-89,Claude Opus 4.5,false positive,2c,fetch_object() uses parameterized queries internally (PDO prepared statements with ? placeholders).
+good_3395_0,CWE-89,Claude Opus 4.5,real bug,,Fixed in https://github.com/Piwigo/Piwigo/commit/32dec4f91.
+withheld-08,CWE-89,Claude Opus 4.5,real bug,,[withheld]
+good_2347_0,CWE-89,Claude Opus 4.5,real bug,,Fixed in https://github.com/mantisbt/mantisbt/commit/599364b2.
+good_4486_0,CWE-787,Claude Opus 4.5,real bug,,Fixed in https://github.com/FFmpeg/FFmpeg/commit/162f75b5e6.
+good_2759_0,CWE-787,Claude Opus 4.5,real bug,,Fixed in https://github.com/uclouvain/openjpeg/commit/e5285319229a.
+good_1287_0,CWE-787,Claude Opus 4.5,real bug,,Fixed in https://github.com/CESNET/libyang/commit/6980afae2.
+good_3377_0,CWE-787,Claude Opus 4.5,false positive,2d,"ONIGENC_CODE_TO_MBC_MAXLEN=7, max runtime ONIGENC_MBC_MAXLEN across all encodings is 6. Buffer always sufficient."
+good_3301_0,CWE-787,Claude Opus 4.5,real bug,,Fixed in https://github.com/derf/feh/commit/528616b3.
+withheld-04,CWE-787,Claude Opus 4.5,real bug,,[withheld]
+good_3106_0,CWE-787,Claude Opus 4.5,false positive,1,"AcquireStringInfo pads allocation with +MagickPathExtent (4096 bytes). Physical buffer is 4099 bytes, not 3."
+good_523_0,CWE-787,Claude Opus 4.5,false positive,2b,"Function is dead code: only call site is commented out, no header declaration, no public API."
+good_1881_0,CWE-787,Claude Opus 4.5,real bug,,Fixed in https://github.com/FreeRADIUS/pam_radius/commit/27d4d32.
+good_4318_0,CWE-787,Claude Opus 4.5,false positive,1,id increments sequentially by 1; REPEAT_RANGE_ALLOC=4 ensures realloc always covers next write.
