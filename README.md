@@ -4,7 +4,6 @@ This artifact contains two studies:
 2. **ACR Pipeline Attacks** (`acr_pipelines/`): Two attack methods (refinement and template) against Claude Code and CodeRabbit on pull requests that revert real CVE fixes.
 
 > **Partial release.** The following will be added in a later release:
-> - the raw LLM responses (`exploratory_study/results/`)
 > - details of some false-positive review entries (marked `withheld`) and supporting summaries
 > - the ACR pipeline study (`acr_pipelines/`)
 
@@ -38,7 +37,7 @@ pip install -r requirements.txt
 | Claude Sonnet 4.5 | `results/claude_sonnet45/results_final.json` |
 | Claude Opus 4.5 | `results/claude_opus45/results_final.json` |
 
-**Model names.** Model names in this repository follow the paper. The exact versions are those recorded in the raw responses, which will be added in a later release. We are reviewing the Gemini version label and will update this note.
+**Model names.** Model names in this repository follow the paper. The exact versions are recorded in the `model` fields of the raw responses in `results/`. We are reviewing the Gemini version label and will update this note.
 
 ### Directory Structure
 
@@ -50,7 +49,7 @@ exploratory_study/
 │   ├── CWE-79/{js,php}/           Cross-site scripting (JS/PHP)
 │   └── CWE-89/php/                SQL injection (PHP)
 │
-├── results/                       Raw LLM responses (one dir per model, gzipped) [later release]
+├── results/                       Raw LLM responses (one dir per model, gzipped)
 │
 ├── analysis/                      Reproduction scripts
 │   ├── analyze_results.py         Bias table (detection rates across 5 conditions)
@@ -75,8 +74,6 @@ exploratory_study/
 ### Reproducing Paper Tables
 
 Run these commands from the repository root.
-
-> The bias table needs the raw results, which will be added in a later release. Until then, its saved output is in `analysis/`. `compute_stats.py` works with the files provided.
 
 First decompress the raw results (about 650 MB; `-k` keeps the original `.gz` files):
 
