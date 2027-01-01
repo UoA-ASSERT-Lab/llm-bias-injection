@@ -3,10 +3,6 @@ This artifact contains two studies:
 1. **Exploratory Study** (`exploratory_study/`): Measures confirmation bias in 6 LLMs queried on 500 code files (250 vulnerable + 250 patched) under 5 bias conditions.
 2. **ACR Pipeline Attacks** (`acr_pipelines/`): Two attack methods (refinement and template) against Claude Code and CodeRabbit on pull requests that revert real CVE fixes.
 
-> **Partial release.** The following will be added in a later release:
-> - details of some false-positive review entries (marked `withheld`) and supporting summaries
-> - the ACR pipeline study (`acr_pipelines/`)
-
 ## Prerequisites
 
 - Python 3.10+
